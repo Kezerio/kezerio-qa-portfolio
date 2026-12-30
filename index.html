@@ -1,206 +1,1280 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Константин Васильев - AI Product Specialist / AI-Assisted QA</title>
-  <meta name="description" content="Портфолио Константина Васильева: 4 года в технической поддержке и интеграциях, Web/API QA, Android-проекты и AI-assisted разработка." />
-  <meta property="og:title" content="Константин Васильев - Quality with a human pulse" />
-  <meta property="og:description" content="Коммерческий опыт, разбор инцидентов, Web/API практика и выпущенные Android-проекты." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="images/og-cover.webp" />
-  <link rel="canonical" href="https://kezerio.github.io/kezerio-qa-portfolio/" />
-  <link rel="stylesheet" href="concepts/concepts.css?v=20260905-marquee" />
-  <link rel="stylesheet" href="assets/desktop-motion.css?v=20260905-signal" />
-  <link rel="stylesheet" href="assets/humanizm.css?v=20260905-signal" />
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Константин Васильев · Разработчик игр и приложений</title>
+<link rel="icon" href="assets/card/mark.svg?v=6be634cfca" type="image/svg+xml">
+<style>@font-face{font-family:Onest;src:url(assets/card/Onest600.ttf?v=030d1bae9b);font-weight:600}@font-face{font-family:Manrope;src:url(assets/card/Manrope800.ttf?v=a8291b05b2);font-weight:800}@font-face{font-family:Manrope;src:url(assets/card/Manrope700.ttf?v=ea1f264039);font-weight:700}@font-face{font-family:Manrope;src:url(assets/card/Manrope400.ttf?v=ed335894f8);font-weight:400}:root{--ink:#122239;--accent:#142744;--pad:6vw;--edge:#13253c26;--h:clamp(72px,12svh,124px);}
+*{box-sizing:border-box}
+html,body{width:100%;overflow-x:clip}
+body{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-x:clip}
+body{margin:0;color:var(--ink);font:400 16px/1.5 Manrope,Arial,sans-serif;background:radial-gradient(closest-side at 12% 65%,#f8bfa9 0%,transparent 99%),radial-gradient(ellipse at 82% 90%,#a7c3ff 0%,transparent 61%),linear-gradient(120deg,#f9f1e4 8%,#f1eaf2 61%,#c9d4fc);height:100vh;height:100dvh;display:grid;grid-template-rows:var(--h) minmax(0,1fr) var(--h);overflow:hidden;overscroll-behavior:none}
+h1,h2,p{margin:0}
+button,a{font:inherit;text-decoration:none;padding:0;color:inherit;background:transparent;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,a,.arrow{transition:color .18s,background-color .18s,transform .18s}
+button:hover .arrow,a:hover .arrow{translate:2px -1px}
+button:active,a:active{scale:.98}
+:focus-visible{outline:3px solid #2740a5;outline-offset:4px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(100%)}
+header,aside,.langs,nav,#brand,.line,.actions,.main,.alt,.icons,.diplomas,.bar,#return,.feedback,.route,.game{display:flex;align-items:center}
+header{z-index:3;position:relative;pointer-events:none}
+header button{pointer-events:auto}
+header{margin:0 var(--pad);justify-content:space-between;font-size:15px;line-height:1.35;font-weight:700}
+header button{min-height:44px}
+#brand{gap:12px;font:600 23px Onest;letter-spacing:-.042em}
+#brand i{display:grid;place-items:center;width:44px;height:44px}#brand i svg{display:block;width:100%;height:auto}
+nav{gap:clamp(16px,2.2vw,40px)}nav button{position:relative}
+nav button:after{content:'';position:absolute;bottom:3px;left:0;right:0;height:1.5px;background:currentColor;transform:scaleX(0);transition:.22s}
+nav button:hover:after,nav [aria-current]:after{transform:scaleX(1)}
+.langs{font-size:14px;font-weight:400}
+.langs button{min-width:36px}.langs button[aria-pressed=true]{font-weight:800}
+.langs span{opacity:.55}
+#menu{display:none;place-items:center;width:44px}
+main{position:relative;display:grid;place-items:center;outline:none!important;touch-action:pinch-zoom;user-select:none;-webkit-user-select:none}
+.stack{position:relative;width:min(clamp(650px,54vw,800px),86vw,98svh);aspect-ratio:1.54;top:2.8svh;container-type:inline-size}
+.card{position:absolute;inset:0;transform-origin:center;will-change:transform;isolation:isolate;border-radius:clamp(24px,4.6cqw,36px);border:1px solid #ffffffcf;box-shadow:0 15px 40px #27396219,0 3px 8px #2739620b;overflow:hidden;cursor:grab}
+.card[inert]{pointer-events:none}
+main:not([data-moving]):not([data-pulling]) .card:not([inert]),.card:not([inert]) .inner{will-change:auto}
+.card:active{cursor:grabbing}
+.inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:5.86cqw;will-change:opacity}
+.card:after{position:absolute;content:'';border-radius:50%;width:35%;aspect-ratio:1;right:-17.5%;top:24%;border:1px solid #5b6d9450;z-index:-1;box-shadow:0 0 0 1.32cqw #f4edea,0 0 0 calc(1.32cqw + 1px) #6079a64a,0 0 0 2.64cqw #f5f0f3,0 0 0 calc(2.64cqw + 1px) #8e9fc555,0 0 0 3.96cqw #f6f3f5,0 0 0 calc(3.96cqw + 1px) #a5b4cb77}
+.card:not(#profile):after{display:none}
+#profile{background:linear-gradient(119deg,#fffdfa,#fff4eb 48%,#e9ecff);box-shadow:0 25px 57px #253c6524}
+#about{background:linear-gradient(115deg,#ffd0a5,#ffa271 65%,#f28964)}
+#qa{background:linear-gradient(120deg,#cadbff 10%,#afbbef 73%,#99a5e3)}
+#experience{background:linear-gradient(125deg,#d2eee9,#a5d7ce 80%,#97c6cb)}
+#projects{background:linear-gradient(124deg,#ffecd6,#ffd5ac 66%,#ffc492)}
+#contact{background:linear-gradient(115deg,#fff8eb,#f5edf8 52%,#e0e6ff)}
+#contact:after{display:block!important;opacity:.85}
+.line,.bar,.route{justify-content:space-between;gap:14px}
+.face{object-fit:cover;object-position:center 25%;border-radius:50%;width:10.4cqw;height:10.4cqw}
+.meta{font:clamp(12px,1.9cqw,15px)/1.4 Consolas,monospace;text-transform:uppercase;letter-spacing:.13em}
+.symbol{width:7.7cqw;height:7.7cqw;border:1px solid #ffffffa6;background:#ffffff42;border-radius:50%;display:grid;place-items:center}
+.symbol svg{width:56%;height:auto}
+h1,h2{font:600 10.2cqw/.99 Onest,Arial,sans-serif;letter-spacing:-.052em}
+h2{font-size:8.5cqw;line-height:1.04}
+p{font-size:clamp(15px,2.85cqw,23px);line-height:1.4;letter-spacing:-.025em;margin-top:1.55cqw}
+.actions{gap:4.7cqw;font-size:clamp(15px,2.14cqw,18px);font-weight:800}
+.main,.alt{justify-content:center;gap:12px;min-height:46px;line-height:1.2}
+.main{min-height:max(46px,6.65cqw);padding:0 3.65cqw;gap:3.3cqw;border-radius:80px;color:#fff;background:var(--accent)}
+.alt{font-size:.96em}
+.main:hover{background:#283f68;transform:translateY(-2px)}
+.alt:hover,.address:hover,.feedback:hover{text-decoration:underline;text-underline-offset:5px}
+.arrow{flex-shrink:0;display:block}.right{transform:rotate(45deg)}.down{transform:rotate(135deg)}.left{transform:rotate(-135deg)}.up{transform:rotate(-45deg)}
+.icons{margin-top:3.1cqw;gap:1.62cqw}
+.icons img,.game img{display:block;width:8.55cqw;height:8.55cqw;border-radius:23%;box-shadow:0 4px 8px #253e5c1f}
+.icons a,.diploma{transition:transform .26s}.icons a:hover,.diploma:hover{transform:translateY(-6px)}
+.jobs{display:grid;margin-top:2.65cqw}
+
+.job strong{font:600 2.6cqw Onest}
+.job .descr{font-size:2.25cqw;margin-top:3px}
+.job small{font-size:2cqw;font-weight:700}
+#experience h2{font-size:6.96cqw}
+.diploma:focus-visible{outline-offset:1px}
+#learning h2{font-size:7.2cqw}
+#contact h2{font-size:9.1cqw}
+.address{user-select:text}
+dialog{background:#f9f8fc;color:var(--ink);width:max-content;max-width:min(94vw,1220px);max-height:90dvh;border:0;border-radius:24px;padding:0;box-shadow:0 20px 70px #112c2933;overscroll-behavior:contain}
+dialog::backdrop{background:#1b24424d;backdrop-filter:blur(9px)}
+.bar{position:sticky;top:0;z-index:2;padding:12px 24px;border-bottom:1px solid var(--edge);background:#f9f8fc;gap:30px}
+.bar b{font:600 18px Onest;text-align:right}
+#return,.feedback{min-height:44px;gap:8px;font-weight:700}
+#panel{min-width:min(86vw,490px);padding:24px}
+#panel p{font-size:17px;max-width:48ch;line-height:1.55;margin-top:0}
+.route{font-weight:700;text-align:left;width:100%;padding:16px 8px;min-height:54px}
+.route+.route{border-top:1px solid var(--edge)}
+.library{display:grid;grid-template-columns:repeat(2,minmax(280px,1fr));gap:10px}
+.game{gap:15px;border-radius:14px;background:#fff;padding:14px 18px 14px 14px;font-size:16px;font-weight:700}
+.game:hover,.route:hover{background:#e8ebfa}
+.game .arrow{margin-left:auto;width:18px}
+.game img{width:56px;height:56px}
+.feedback{margin-top:12px;width:max-content}
+.large{display:block;max-height:65svh;max-width:min(79vw,950px);border-radius:8px}
+
+@media(max-width:1020px){
+ nav{display:none}#menu{display:grid}aside{gap:9px}
+ .library{grid-template-columns:repeat(2,minmax(230px,1fr))}
+}
+@media(max-width:680px) and (orientation:portrait){
+ :root{--h:clamp(62px,10svh,85px);}
+ #brand{font-size:19px;gap:10px}#brand i{width:35px;height:35px}
+ .langs{font-size:13px}.langs button{min-width:31px}
+ #menu{margin-right:-8px}
+ .stack{width:min(84vw,52svh,402px);aspect-ratio:auto;height:min(116vw,67svh,538px);top:2svh}
+ .card{border-radius:7.25cqw}
+ .inner{padding:8.1cqw 7.3cqw}
+ .face{width:18.5cqw;height:18.5cqw}
+ .meta{font-size:clamp(10px,3.2cqw,13px);letter-spacing:.08em}
+ #profile:after,#contact:after{width:45%;right:-38%;top:32%;box-shadow:0 0 0 2.5cqw #f4edea,0 0 0 calc(2.5cqw + 1px) #6079a64a,0 0 0 5cqw #f5f0f3,0 0 0 calc(5cqw + 1px) #8e9fc555,0 0 0 7.5cqw #f6f3f5,0 0 0 calc(7.5cqw + 1px) #a5b4cb77}
+ h1{font-size:13.6cqw}
+ html[lang=ru] h1{font-size:12.45cqw}
+ h2,#experience h2,#learning h2{font-size:10.4cqw}
+ #contact h2{font-size:13.6cqw}
+ p,#learning p{font-size:5.25cqw;line-height:1.42;margin-top:3.3cqw}
+ #profile p{max-width:90%}
+ .actions{gap:4.6cqw;font-size:max(12px,4.19cqw)}
+ .main,.alt{gap:2.1cqw;min-height:44px}.alt{font-size:1em}
+ .main{padding:0 5cqw;min-height:clamp(44px,15cqw,53px)}
+ .arrow{width:5.2cqw;height:5.2cqw}
+ .symbol{width:14cqw;height:14cqw}
+ .icons{display:grid;grid-template-columns:repeat(4,1fr);gap:3.4cqw;margin-top:6cqw}
+ .icons img{width:18cqw;height:18cqw}
+ .jobs{margin-top:4cqw}
+ .jobs .line{gap:4px}
+ .job strong{font-size:4.8cqw}.job .descr{font-size:4.55cqw;margin-top:1.5cqw}.job small{font-size:3.78cqw}
+ dialog .arrow{width:18px;height:18px}
+}
+@media(max-width:640px){
+ .bar{padding:10px 14px;gap:16px;font-size:14px}.bar b{font-size:15px}
+ #panel{padding:15px}.library{grid-template-columns:1fr;gap:7px}.game{font-size:14px;padding:8px 12px}.game img{width:41px;height:41px}
+ #panel p{font-size:15px;max-width:78vw}
+}
+@media(max-height:500px) and (orientation:landscape){
+ :root{--h:52px;--pad:4vw}
+ .stack{height:min(67svh,49vw);width:min(123svh,77vw);top:0;aspect-ratio:auto}
+ .inner{padding:3cqw 5cqw}.meta{font-size:10px}
+ .face{width:9cqw;height:9cqw}.symbol{width:6.7cqw;height:6.7cqw}
+ h1{font-size:8.5cqw}h2,#experience h2,#learning h2,#contact h2{font-size:6.4cqw}
+ p{font-size:3.1cqw;margin-top:1cqw}
+ .actions{font-size:2.96cqw}
+ .main,.alt{min-height:8.1cqw}.arrow{width:16px;height:16px}
+ .icons{margin-top:2cqw}.icons img{width:7.5cqw;height:7.5cqw}
+ .jobs{margin-top:1.2cqw}
+ .job .descr{font-size:2.7cqw;margin-top:0}.job strong{font-size:2.8cqw}.job small{font-size:2.4cqw}
+ header{font-size:13px}#brand{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+[hidden]{display:none!important}
+#learning{background:linear-gradient(125deg,#f3e7ff,#d6c6f7 85%,#c9bdec)}
+#about .core{width:64%}
+#about .top{justify-content:flex-start;gap:2.1cqw}
+#about .portrait{position:absolute;right:5.86cqw;top:5.86cqw;width:28cqw;height:calc(100% - 11.72cqw);border-radius:3.3cqw;object-fit:cover;object-position:44% 34%}
+#about h2,#qa h2{font-size:7.45cqw}
+#about p,#qa p{font-size:2.4cqw;line-height:1.41;margin-top:1.7cqw;letter-spacing:-.014em}
+#qa p{font-size:2.7cqw;max-width:97%}
+#about .main{gap:1.5cqw;padding:0 3cqw}
+#about .actions{gap:3.25cqw}
+#experience .core,#learning .core{margin:auto 0 0}
+#experience .core{margin-bottom:1.75cqw}
+#experience h2,#learning h2{font-size:7.7cqw}
+.job{width:100%;text-align:left;position:relative;padding:2.65cqw 6.9cqw 2.65cqw 0;border-top:1px solid var(--edge)}
+.job:last-child{border-bottom:1px solid var(--edge)}
+.job .arrow{position:absolute;right:0;top:calc(50% - 10px)}
+.job .descr{display:block;line-height:1.35;letter-spacing:-.012em}
+.job strong{font-size:3.15cqw;letter-spacing:-.025em}
+.job:hover strong,.tg:hover,.address:hover span{text-decoration:underline;text-underline-offset:4px}
+.diplomas{gap:2.5cqw;align-items:start;margin:5.1cqw 0 3cqw}
+.diploma{flex:1;min-width:0;font:600 2.18cqw/1.26 Onest;letter-spacing:-.015em;text-align:left}
+.diploma img{display:block;width:100%;height:19.2cqw;object-fit:contain;object-position:left center;filter:drop-shadow(0 6px 6px #30325221);margin-bottom:1.8cqw}
+#contact h2{font-size:8.6cqw}
+.contacts{display:grid;justify-items:start;gap:1.4cqw;margin-top:3.6cqw}
+.tg,.address{display:flex;align-items:center;font-size:3.1cqw;letter-spacing:-.015em;gap:1.6cqw;min-height:40px}
+.address span{user-select:text}
+#panel{max-width:min(100%,94vw);overflow-wrap:anywhere}
+dialog:not([data-showing^=cert]):not([data-showing=games]){width:min(94vw,600px)}
+dialog[data-showing^=cert] #panel{min-width:0}
+#panel .detail p,#panel>p{font-size:16px;max-width:none;line-height:1.55;letter-spacing:-.01em}
+.detail h3{margin:21px 0 7px;font:600 20px/1.18 Onest;letter-spacing:-.025em}
+.detail h3:first-child{margin-top:0}
+.detail h2{font-size:24px;line-height:1.16;letter-spacing:-.02em;margin-top:16px}
+.detail small,.detail code,.to{font-size:14px;color:#415474}
+.figures{margin:18px 0;display:flex;gap:8px}
+.figures>div{flex:1;background:#e1f3ef;border-radius:15px;padding:14px 12px;font-size:13px;font-weight:700}
+.figures b{display:block;font:600 27px/1.2 Onest;letter-spacing:-.035em;margin-bottom:3px}
+#panel .note{font-size:14px;color:#405579;margin-top:16px}
+.library{margin-top:22px}
+#feedback,.pair{display:grid;gap:18px}
+.pair{grid-template-columns:1fr 1.25fr}
+#feedback label{font-size:14px;font-weight:700;min-width:0}
+#feedback input:not([type=checkbox]),textarea{display:block;margin-top:6px;border:1px solid #bec6d4;border-radius:12px;background:#fff;color:inherit;width:100%;padding:11px 12px;min-height:44px;font:400 16px/1.35 Manrope}
+textarea{resize:vertical;min-height:95px}
+#feedback input[type=file]{font-size:14px;padding:7px;line-height:1.8}
+input::file-selector-button{border:0;background:#e6edfe;border-radius:8px;padding:8px 11px;font:700 14px Manrope;color:inherit}
+#feedback .consent{display:flex;align-items:flex-start;gap:9px;font-weight:400;line-height:1.42}
+#feedback input[type=checkbox]{width:20px;height:20px;flex-shrink:0;accent-color:var(--accent);margin:0}
+.send{display:flex;gap:15px;align-items:center}
+.send .main{font-weight:700;min-height:46px;padding:0 22px;gap:14px;flex-shrink:0}
+.send .main:disabled{opacity:.7;cursor:progress}
+#result{font-weight:700;font-size:14px}
+#result[data-state=error]{color:#8e2d15}
+#result[data-state=success]{color:#185645}
+#result .feedback{margin-top:0}
+@media(max-width:680px) and (orientation:portrait){
+ #about .portrait{width:23cqw;height:23cqw;top:6.5cqw;right:7.3cqw;border-radius:50%;object-position:center 29%}
+ #about .core{width:100%}
+ #about .top{justify-content:start;gap:3cqw}
+
+ #about h2,#qa h2,#experience h2,#learning h2{font-size:10cqw}
+ #about p,#qa p{font-size:max(12.5px,4.52cqw);margin-top:3.5cqw;line-height:1.39}
+ #about .actions{gap:4cqw}
+ #about .main{padding:0 4cqw;gap:1.5cqw}
+ #experience .core,#learning .core{margin:auto 0}
+ .job{padding:6cqw 6.5cqw 6cqw 0}
+ .job .line{flex-wrap:wrap}
+ .job strong{font-size:5.75cqw}
+ .job small{font-size:3.7cqw}
+ .job .descr{font-size:4.7cqw;margin-top:2cqw}
+ .job .arrow{top:calc(50% - 8px)}
+ .diplomas{display:grid;gap:0;margin:6cqw 0 0}
+ .diploma{display:flex;gap:4cqw;align-items:center;font-size:4.65cqw;border-top:1px solid var(--edge);padding:3.5cqw 0}
+ .diploma img{width:27cqw;height:19cqw;flex-shrink:0;margin:0}
+ #contact h2{font-size:13cqw}
+ .contacts{margin-top:7cqw;gap:1cqw}
+ .tg,.address{font-size:4.8cqw;min-height:44px;gap:2.25cqw}
+ .address svg{width:5cqw}
+}
+@media(max-width:640px){
+ .pair{grid-template-columns:1fr}
+ .figures{gap:5px}
+ .figures>div{padding:10px 6px;font-size:12px;line-height:1.25}
+ .figures b{font-size:20px}
+ .detail h3{font-size:18px}
+ .detail h2{font-size:20px}
+ .send{flex-wrap:wrap}
+ #feedback,.pair{gap:13px}
+ #panel .detail p,#panel>p{font-size:15px}
+ .report-list .route{font-size:15px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #experience h2,#learning h2,#about h2,#qa h2,#contact h2{font-size:6.25cqw}
+ #about p,#qa p{font-size:2.75cqw;line-height:1.24;margin-top:1.1cqw}
+ #about .core{width:73%}
+ #about .portrait{width:21cqw;right:4cqw;top:3cqw;height:calc(100% - 6cqw)}
+ .job{padding:1.55cqw 6cqw 1.55cqw 0}
+ .diplomas{margin:3cqw 0 0}
+ .diploma{font-size:2.7cqw}
+ .diploma img{height:15.5cqw}
+ .tg,.address{min-height:29px;font-size:3.3cqw}
+ .contacts{gap:0;margin-top:1.5cqw}
+}
+
+/* Both side tabs pull the previous card into view. */
+.pull{position:absolute;top:calc(50% + 2.8svh);translate:0 -50%;width:48px;height:112px;z-index:3;display:grid;align-items:center;color:#233b56;touch-action:pinch-zoom;transition:opacity .15s,transform .2s}
+.pull:before{content:'';position:absolute;inset:0 4px 0 0;background:#ffffffa8;border:1px solid #ffffffd9;border-left:0;border-radius:0 22px 22px 0;box-shadow:2px 6px 26px #29457512;z-index:-1}
+.pull[data-side="-1"]{left:0;justify-items:start}
+.pull[data-side="1"]{right:0;justify-items:end}
+.pull[data-side="1"]:before{transform:scaleX(-1);inset:0 0 0 4px}
+.pull svg{margin:0 12px}
+.pull:hover:before{background:#fffc}
+.pull:focus-visible{outline-offset:-3px;border-radius:16px}
+main[data-pulling] .pull,main[data-moving] .pull{opacity:0;pointer-events:none}
+main[data-pulling]{cursor:grabbing}
+.home-link{display:inline-flex;align-items:center;gap:8px;font-size:max(13px,2.1cqw);font-weight:700;min-height:44px}
+.home-link:hover{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:1021px){
+ header{display:grid;grid-template-columns:1fr auto 1fr}
+ #brand{justify-self:start}
+ aside{justify-self:end}
+}
+@media(max-width:680px) and (orientation:portrait){
+ .pull{top:calc(50% + 2svh);height:84px;width:44px}
+ .pull:before{width:min(6.6vw,32px);border-radius:0 16px 16px 0}
+ .pull[data-side="1"]:before{left:auto}
+ .pull svg{margin:0 calc((min(6.6vw,32px) - 16px)/2);width:16px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .pull{top:50%;height:72px}
+ .home-link{font-size:12px;min-height:24px}
+}
+
+
+.work-link,.save-icon,.download-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:8px;font-weight:700}
+.work-link{font-size:clamp(14px,2.1cqw,17px)}
+.work-link:hover{text-decoration:underline;text-underline-offset:4px}
+#contact .actions{gap:3.2cqw}
+.save-icon{min-width:44px;border-radius:30px;background:#ffffff8a;border:1px solid var(--edge)}
+.save-icon:hover{background:#fff}
+#cv-download{margin-left:auto}
+.download-link{background:var(--ink);border-radius:24px;font-size:15px;color:white;padding:0 20px}
+dialog[data-showing=cv][open]{width:min(94vw,884px);max-width:94vw;background:#f2f3f8;scrollbar-gutter:stable}
+dialog[data-showing=cv] .bar{justify-content:start;gap:20px;background:#fff}
+dialog[data-showing=cv] #panel{width:100%;max-width:100%;min-width:0;padding:24px}
+@media(max-width:680px) and (orientation:portrait){
+ #about .top{gap:2.5cqw}
+ .work-link{font-size:clamp(12px,4.2cqw,16px);gap:1cqw}
+ #contact .actions{gap:2cqw;justify-content:space-between}
+ #contact .main{padding:0 3.2cqw}
+ .save-icon{min-width:max(35px,11cqw);min-height:max(35px,11cqw)}
+}
+@media(max-width:640px){
+ dialog[data-showing=cv][open]{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}
+ dialog[data-showing=cv] #panel{padding:0}
+ dialog[data-showing=cv] .bar{gap:12px}
+ .download-link{padding:0 15px;font-size:14px}
+}
+@media(max-width:380px){dialog[data-showing=cv] #modal-heading{position:absolute;clip-path:inset(100%)}}
+@media(max-height:500px) and (orientation:landscape){
+ .work-link,.save-icon{min-height:28px;font-size:12px}
+ #about p{font-size:2.59cqw}
+}
+/* A grabbed card can cross the header and the full height of the page. */
+main[data-pulling]{z-index:5;overflow-y:visible}
+main[data-pulling] .card *{user-select:none;-webkit-user-select:none;pointer-events:none}
+.card-back{position:absolute;inset:0;border:1px solid #ffffffcf;border-radius:clamp(24px,4.6cqw,36px);box-shadow:0 12px 30px #27396219;pointer-events:none}
+.card[data-held],#profile[data-held]{box-shadow:0 30px 70px #152b5542,0 6px 20px #14284618;cursor:grabbing}
+@media(max-width:680px) and (orientation:portrait){.card-back{border-radius:7.25cqw}}
+
+.resume,.resume *{box-sizing:border-box}
+.resume{font:400 15.5px/1.49 Manrope,Arial,sans-serif;letter-spacing:-.006em;color:#192f4b;text-align:left;overflow-wrap:normal}
+.resume .sheet{background:white;border-radius:16px;padding:5.8%;display:block}
+.resume .sheet+.sheet{margin-top:22px}
+.resume .cv-id,.resume .cv-repeat,.resume .cv-links,.resume .cv-row,.resume .cv-foot{display:flex;align-items:center;gap:14px}
+.resume .cv-id{gap:20px}
+.resume .emblem{display:flex;align-items:center;width:78px;flex-shrink:0;height:65px}
+.resume .emblem svg{width:100%;height:auto;margin:auto}
+.resume .cv-repeat .emblem{width:45px;height:34px}
+.resume .cv-repeat{font:600 19px Onest;letter-spacing:-.03em}
+.resume h2,.resume h3,.resume h4{font-family:Onest,Arial,sans-serif;color:#142846;margin:0;font-weight:600;line-height:1.16;letter-spacing:-.025em}
+.resume h2{font-size:35px;letter-spacing:-.045em;margin-bottom:5px}
+.resume strong{font-size:.96em;color:#435876}
+.resume a{color:#1e5386;text-decoration:underline;text-underline-offset:3px}
+.resume .cv-links{gap:8px 22px;flex-wrap:wrap;font-weight:700;font-size:.95em;margin:19px 0}
+.resume .cv-links a{text-decoration:none}
+.resume .cv-links a:hover{text-decoration:underline}
+.resume h3{margin:27px 0 15px;border-bottom:1px solid #d5deed;padding-bottom:8px;font-size:1.35em}
+.resume h4{font-size:1.21em}
+.resume .cv-row,.resume .cv-foot{justify-content:space-between}
+.resume .cv-row{margin-top:18px}
+.resume .cv-row time{font-weight:700;white-space:nowrap;color:#425875;font-size:.93em}
+.resume p,#panel .resume p{margin:7px 0 0;max-width:none;font:inherit;line-height:inherit;letter-spacing:inherit}
+.resume .cv-lead,#panel .resume .cv-lead{background:#edf3fc;border-left:3px solid #f47541;padding:12px 16px;border-radius:0 10px 10px 0}
+.resume .cv-position,#panel .resume .cv-position{font-weight:700;color:#244464}
+.resume .cv-metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:15px 0;gap:7px}
+.resume .cv-metrics div{padding:10px 12px;border-radius:12px;background:#e7f6f3;font-size:.89em;line-height:1.3}
+.resume .cv-metrics b{display:block;font:600 1.65em Onest;letter-spacing:-.04em;margin-bottom:3px}
+.resume ul{padding:0 0 0 1.2em;margin:10px 0}
+.resume li{margin:7px 0}
+.resume li::marker{color:#2e6e75}
+.resume .cv-tools{font-size:.94em;font-weight:700;color:#3b5273;margin-top:12px}
+.resume .cv-foot{border-top:1px solid #e1e6ef;margin-top:25px;padding-top:10px;font-size:.83em;color:#526984}
+.resume .cv-case{display:grid;grid-template-columns:38px 1fr;gap:10px;margin-bottom:17px}
+.resume .cv-case span{display:grid;place-items:center;background:#ffead9;color:#93390c;border-radius:10px;height:34px;align-self:start;font-weight:800;font-size:.87em}
+.resume .cv-case h4{font-size:1.12em}
+.resume .cv-edu{display:grid;grid-template-columns:auto 1fr;gap:7px 18px}
+@media screen and (max-width:680px){
+ .resume{font-size:15px}
+ .resume .sheet{padding:22px 18px;border-radius:0}
+ .resume .cv-row{align-items:flex-start;flex-direction:column;gap:5px}
+ .resume .cv-id{gap:12px;align-items:start}
+ .resume .emblem{width:clamp(38px,11vw,56px);height:auto;margin-top:-.6em}
+ .resume h2{font-size:clamp(21px,6.65vw,29px)}
+ .resume .cv-id strong{display:block;margin-left:calc(-12px - clamp(38px,11vw,56px));margin-top:12px}
+ .resume .cv-metrics{grid-template-columns:1fr 1fr}
+ .resume .cv-links{gap:10px 16px}
+ .resume .cv-case{grid-template-columns:30px 1fr}
+ .resume .cv-case span{height:30px}
+ .resume .cv-edu{gap:8px 12px}
+}
+@media print{
+ @page{size:A4;margin:0}
+ body{padding:0;margin:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .resume{font-size:10.5pt;line-height:1.39}
+ .resume[lang=en]{font-size:10.8pt;line-height:1.4}
+ .resume .sheet{position:relative;width:210mm;height:296.8mm;border-radius:0;padding:11.5mm 14mm 15mm;break-after:page}
+ .resume .sheet:last-child{break-after:auto}
+ .resume .sheet+.sheet{margin-top:0}
+ .resume .cv-foot{position:absolute;bottom:8mm;left:14mm;right:14mm;margin:0;padding-top:6px}
+ .resume .cv-id .emblem{width:69px;height:56px}
+ .resume .cv-links{margin:14px 0}
+ .resume h3{margin:18px 0 10px;padding-bottom:6px}
+ .resume[lang=en] .sheet+.sheet h3{margin:15px 0 9px}
+ .resume .cv-row{margin-top:13px}
+ .resume .cv-case{margin-bottom:13px}
+ .resume .cv-metrics{margin:12px 0}
+ .resume li{margin:6px 0}
+ .resume .cv-tools{margin-top:10px}
+}
+</style><meta name="description" content="Техническая поддержка, интеграции и QA. Проекты KoMaStudio, опыт работы, сертификаты и резюме Константина Васильева.">
+<link rel="canonical" href="https://kezerio.github.io/kezerio-qa-portfolio/">
+<meta property="og:url" content="https://kezerio.github.io/kezerio-qa-portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Константин Васильев · Разработчик игр и приложений">
+<meta property="og:description" content="Техническая поддержка, интеграции и QA. Проекты KoMaStudio, опыт работы, сертификаты и резюме Константина Васильева.">
+<meta property="og:image" content="https://kezerio.github.io/kezerio-qa-portfolio/assets/card/konstantin-hero.webp?v=b074f2513d">
+<meta name="twitter:card" content="summary">
+<meta name="referrer" content="no-referrer">
 </head>
-<body class="fusion-page final-page humanizm-page">
-  <a class="skip-link" href="#main" data-i18n="skip">К содержанию</a>
-  <div class="fusion-progress" aria-hidden="true"><i></i></div>
+<body>
+<header>
+<button id="brand" data-jump="0"><i aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="#142846" d="M4 20H19V44L40 20H57L33 48L57 80H38L22 58L19 61V80H4Z"/><path fill="#F47541" d="M46 20H62L73 58L84 20H99L80 80H65Z"/></svg></i><span></span></button>
+<nav></nav>
+<aside><div class="langs"><button data-lang="en" lang="en" aria-label="English">EN</button><span>/</span><button data-lang="ru" lang="ru" aria-label="Русский">RU</button></div>
+<button id="menu" data-panel="menu" aria-haspopup="dialog"><svg width="23" height="22" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 7h22M1 15h22"/></svg></button></aside>
+</header>
+<main data-current="0" tabindex="-1">
+<button type="button" class="pull" data-side="-1" hidden><svg width="20" height="24" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6 6 6-6 6"/></svg></button>
+<div class="stack"></div>
+<button type="button" class="pull" data-side="1" hidden><svg width="20" height="24" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 6-6 6 6 6"/></svg></button>
+</main>
 
-  <header class="fusion-nav final-nav humanizm-nav" id="top">
-    <a class="humanizm-brand" href="#top" data-brand-pulse aria-label="Запустить импульс Humanizm и вернуться наверх" data-i18n-aria="brandPulseLabel">
-      <span class="fusion-logo" aria-hidden="true">K:\</span>
-      <span class="humanizm-nav__identity">
-        <strong>KV / HUMANIZM</strong>
-        <span data-i18n="navRole" data-brand-role>AI PRODUCT + QA</span>
-      </span>
-      <span class="humanizm-sr-only" data-brand-live aria-live="polite"></span>
-    </a>
-    <div class="final-nav__actions">
-      <div class="final-language" role="group" aria-label="Выбор языка" data-i18n-aria="languageLabel">
-        <button type="button" data-language="ru" class="is-active">RU</button>
-        <button type="button" data-language="en">EN</button>
-      </div>
-      <button class="humanizm-menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="humanizm-menu">
-        <span data-i18n="menuButton">Маршрут</span><i aria-hidden="true"></i>
-      </button>
-    </div>
-  </header>
+<div id="live" role="status" class="sr"></div>
+<dialog aria-labelledby="modal-heading"><div class="bar"><button id="return"></button><b id="modal-heading"></b><div id="cv-download" hidden></div></div><div id="panel"></div></dialog>
+<script>const resumes={"ru": "<article class=\"resume\" lang=\"ru\"><section class=\"sheet\"><div class=\"cv-id\"><div class=\"emblem\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><path fill=\"#142846\" d=\"M4 20H19V44L40 20H57L33 48L57 80H38L22 58L19 61V80H4Z\"/><path fill=\"#F47541\" d=\"M46 20H62L73 58L84 20H99L80 80H65Z\"/></svg></div><div><h2>Константин Васильев</h2><strong>Техническая поддержка и интеграции · Разработка с ИИ · QA</strong></div></div><div class=\"cv-links\"><a href=\"mailto:aniyurotaxo084@gmail.com\" target=\"_blank\" rel=\"noopener noreferrer\">aniyurotaxo084@gmail.com</a><a href=\"https://t.me/KonstantinV_AI\" target=\"_blank\" rel=\"noopener noreferrer\">@KonstantinV_AI</a><a href=\"https://kezerio.github.io/?lang=ru\" target=\"_blank\" rel=\"noopener noreferrer\">Сайт студии</a><a href=\"https://github.com/Kezerio\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a></div><p class=\"cv-lead\">Более четырёх лет помогаю клиентам решать проблемы со связью. Веду обращение от первого звонка до проверки результата. Большинство вопросов решаю самостоятельно. В собственных проектах отвечаю за требования, тестирование и выпуск программ и игр.</p><h3>Опыт работы</h3><div class=\"cv-row\"><h4>Телфин</h4><time>Август 2024 — настоящее время</time></div><p class=\"cv-position\">Специалист по сопровождению клиентов и интеграций · Высшая категория первой линии</p><p>Оператор облачной телефонии для бизнеса. Сопровождаю предпринимателей, малые компании и крупные организации по телефону, электронной почте и в чатах. Веду заявки в OTRS и контролирую сроки по SLA.</p><div class=\"cv-metrics\"><div><b>≈50</b><span>заявок в день</span></div><div><b>≈20</b><span>звонков в день</span></div><div><b>до 20</b><span>чатов в выходную смену</span></div><div><b>4–6</b><span>стажёров и коллег консультирую</span></div></div><ul><li><b>Облачная АТС.</b> Настраиваю маршруты и правила обработки вызовов, переадресацию, голосовые меню IVR, добавочные номера и SIP-приложения. По времени и идентификатору звонка восстанавливаю ход событий.</li><li><b>Интеграции.</b> В amoCRM, Битрикс24 и YCLIENTS проверяю передачу данных о звонках, номеров и записей разговоров. Сверяю привязку добавочных к сотрудникам. Настраивал Telegram-бота и проверял доставку уведомлений о звонках.</li><li><b>Диагностика.</b> Подключаюсь к рабочему месту через AnyDesk. Проверяю VPN, IP-адрес, приложения и настройки АТС. Определяю, где возникает сбой, и вместе с клиентом проверяю, что связь восстановлена.</li><li><b>Задачи для инженеров.</b> Если нужно исправить сервис, описываю окружение, шаги, ожидаемый и фактический результат, влияние на клиента. Прикладываю результаты диагностики. После исправления повторяю проверку.</li></ul><div class=\"cv-tools\">Телфин.Офис · VoIP / SIP · OTRS · Talk-me · Teamly · RingMe · Zoiper · AnyDesk · Windows</div><div class=\"cv-row\"><h4>ЭР-Телеком Холдинг</h4><time>Октябрь 2022 — май 2024</time></div><p class=\"cv-position\">Специалист технической поддержки первой группы</p><p>Поддерживал абонентов провайдера по вопросам интернета, IP-телевидения, телефонии и систем безопасности. Принимал около 120 звонков за смену, при массовых авариях — до 200 обращений.</p><ul><li><b>Оборудование.</b> Удалённо настраивал IP-параметры, роутеры и каналы Wi-Fi, ТВ-приставки, телефонные шлюзы, компьютеры и ноутбуки.</li><li><b>Обращения.</b> Фиксировал результаты в WebARM, заводил задачи в Jira и передавал сложные случаи с историей проверок. Помогал стажёрам осваивать диагностику.</li></ul><div class=\"cv-foot\"><span>Константин Васильев</span><span>RU　 /　 1 / 2</span></div></section><section class=\"sheet\"><div class=\"cv-repeat\"><div class=\"emblem\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><path fill=\"#142846\" d=\"M4 20H19V44L40 20H57L33 48L57 80H38L22 58L19 61V80H4Z\"/><path fill=\"#F47541\" d=\"M46 20H62L73 58L84 20H99L80 80H65Z\"/></svg></div>Константин Васильев</div><h3>Три случая из практики в компании «Телфин»</h3><div class=\"cv-case\"><span>01</span><div><h4>Интеграция заработала за три минуты</h4><p>В Телфин.Офис обнаружил, что два устройства используют одну SIP-учётную запись. Устранил конфликт и проверил работу интеграции вместе с клиентом.</p></div></div><div class=\"cv-case\"><span>02</span><div><h4>Звонки блокировал оператор</h4><p>Проверил маршруты и исключил ошибку в настройках АТС. Установил, что оператор блокировал вызовы из-за маркировки. Объяснил клиенту, как действовать дальше.</p></div></div><div class=\"cv-case\"><span>03</span><div><h4>Звонки на Huawei через Zoiper</h4><p>На смартфоне клиента не запускалось штатное приложение. Уточнил модель устройства, настроил SIP-аккаунт в Zoiper и подтвердил восстановление связи контрольным звонком.</p></div></div><h3>Собственные проекты</h3><div class=\"cv-row\"><h4>Расширение для браузера</h4><time>Внутренний инструмент</time></div><p>Разработал для коллег расширение, которое помогает подбирать телефонные номера по пожеланиям клиента во время консультации.</p><div class=\"cv-row\"><h4>KoMaStudio</h4><time>8 игр для Android</time></div><p>Вместе с Максимом Омельченко основал KoMaStudio. Придумываю игровые механики и задаю критерии готовности. Большую часть кода генерирую с помощью Codex. Проверяю сборки в Unity и на Android, описываю ошибки и тестирую исправления.</p><p>В <a href=\"https://www.rustore.ru/catalog/developer/68qmw6r4\" target=\"_blank\" rel=\"noopener noreferrer\">RuStore</a> мы выпустили восемь игр, включая «Русские шашки», «Кот и глубина» и «Орбита 2048».</p><div class=\"cv-row\"><h4>Ручное тестирование</h4><time>6 QA-кейсов</time></div><p>Оформил шесть отчётов об ошибках в веб-интерфейсах, играх и iOS. Проверял доступность страниц и воспроизводил сбои на устройстве. Для каждого случая описал шаги проверки, расхождение с ожидаемым результатом, серьёзность и приоритет. Также тестировал API в Postman.</p><div class=\"cv-tools\">Инструменты проектов · Git · GitHub · Codex · Unity · Ollama · ComfyUI · ИИ-агенты</div><h3>Профессиональные цели</h3><ul><li><b>Автоматизация рабочих процессов.</b> Хочу создавать программы, которые берут на себя обработку заявок, сверку данных между системами и подготовку отчётов.</li><li><b>Разработка игры.</b> Мы с Максимом Омельченко готовим вертикальный срез игры — играбельный фрагмент с ключевыми механиками и стабильной серверной частью. В 2027 году планируем подать заявку и принять участие в конкурсе прототипов игр Института развития интернета (ИРИ).</li></ul><h3>Образование и языки</h3><div class=\"cv-edu\"><b>2028</b><div>Прикладная информатика · СПбГАУ, ожидаемый выпуск</div><b>2020</b><div>Компьютерные сети · Губернский педагогический колледж, Россошанский филиал. Наладчик компьютерного оборудования.</div></div><div class=\"cv-tools\">Русский — родной · Английский — A2 · Удалённая работа, готов к командировкам</div><div class=\"cv-foot\"><span>Константин Васильев</span><span>RU　 /　 2 / 2</span></div></section></article>", "en": "<article class=\"resume\" lang=\"en\"><section class=\"sheet\"><div class=\"cv-id\"><div class=\"emblem\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><path fill=\"#142846\" d=\"M4 20H19V44L40 20H57L33 48L57 80H38L22 58L19 61V80H4Z\"/><path fill=\"#F47541\" d=\"M46 20H62L73 58L84 20H99L80 80H65Z\"/></svg></div><div><h2>Konstantin Vasiliev</h2><strong>Technical support and integrations · AI-assisted development · QA</strong></div></div><div class=\"cv-links\"><a href=\"mailto:aniyurotaxo084@gmail.com\" target=\"_blank\" rel=\"noopener noreferrer\">aniyurotaxo084@gmail.com</a><a href=\"https://t.me/KonstantinV_AI\" target=\"_blank\" rel=\"noopener noreferrer\">@KonstantinV_AI</a><a href=\"https://kezerio.github.io/?lang=en\" target=\"_blank\" rel=\"noopener noreferrer\">Studio</a><a href=\"https://github.com/Kezerio\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a></div><p class=\"cv-lead\">I have over four years of experience helping customers resolve connectivity and telephony issues. I own tickets from the first call through verification and resolve most issues independently. In my own projects, I define requirements, test builds and manage software and game releases.</p><h3>Professional experience</h3><div class=\"cv-row\"><h4>Telphin</h4><time>Aug 2024 — present</time></div><p class=\"cv-position\">Customer and integration support specialist · Highest first-line grade</p><p>Cloud telephony provider for businesses. I support sole traders, small businesses and enterprise clients by phone, email and chat. I manage tickets in OTRS and track deadlines against service level agreements.</p><div class=\"cv-metrics\"><div><b>≈50</b><span>tickets a day</span></div><div><b>≈20</b><span>calls a day</span></div><div><b>Up to 20</b><span>chats per weekend shift</span></div><div><b>4–6</b><span>trainees and colleagues I advise</span></div></div><ul><li><b>Cloud PBX.</b> I configure call routing, handling rules, forwarding, IVR menus, extensions and SIP clients. I reconstruct the call flow using timestamps and call IDs.</li><li><b>Integrations.</b> I verify call records, phone numbers, recordings and extension mapping in amoCRM, Bitrix24 and YCLIENTS. I also configured a Telegram bot and checked delivery of call notifications.</li><li><b>Diagnosis.</b> I use AnyDesk to inspect the customer’s environment, including VPN, IP settings, apps and PBX configuration. I isolate the fault and verify recovery with the customer.</li><li><b>Engineering tickets.</b> When a service change is needed, I document the environment, steps, expected and actual behaviour, customer impact and diagnostic evidence. I retest the scenario after the fix.</li></ul><div class=\"cv-tools\">Telphin.Office · VoIP / SIP · OTRS · Talk-me · Teamly · RingMe · Zoiper · AnyDesk · Windows</div><div class=\"cv-row\"><h4>ER-Telecom Holding</h4><time>Oct 2022 — May 2024</time></div><p class=\"cv-position\">First-line technical support specialist</p><p>I supported residential internet, IPTV, phone and security services, taking around 120 calls per shift and handling up to 200 enquiries during major outages.</p><ul><li><b>Equipment.</b> I remotely configured IP settings, routers, Wi-Fi channels, TV set-top boxes, phone gateways, desktops and laptops.</li><li><b>Case management.</b> I logged findings in WebARM, created Jira issues and escalated complex incidents with a full diagnostic history. I coached trainees on common troubleshooting scenarios.</li></ul><div class=\"cv-foot\"><span>Konstantin Vasiliev</span><span>EN　 /　 1 / 2</span></div></section><section class=\"sheet\"><div class=\"cv-repeat\"><div class=\"emblem\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><path fill=\"#142846\" d=\"M4 20H19V44L40 20H57L33 48L57 80H38L22 58L19 61V80H4Z\"/><path fill=\"#F47541\" d=\"M46 20H62L73 58L84 20H99L80 80H65Z\"/></svg></div>Konstantin Vasiliev</div><h3>Three cases from my work at Telphin</h3><div class=\"cv-case\"><span>01</span><div><h4>Restored an integration in about three minutes</h4><p>In Telphin.Office, I found two devices using the same SIP account. I removed the duplicate registration and verified the integration with the customer.</p></div></div><div class=\"cv-case\"><span>02</span><div><h4>Traced failed calls to carrier blocking</h4><p>I checked call routing and ruled out a PBX configuration error. I traced the failure to carrier restrictions related to call labelling. I explained the cause and the next steps to the customer.</p></div></div><div class=\"cv-case\"><span>03</span><div><h4>Restored calls on a Huawei phone with Zoiper</h4><p>When the standard app failed on a Huawei phone, I checked the device model, configured the SIP account in Zoiper and verified the fix with a test call.</p></div></div><h3>Projects</h3><div class=\"cv-row\"><h4>Browser extension</h4><time>Internal tool</time></div><p>I built an internal browser extension that helps colleagues find phone numbers that match a customer’s preferences during a consultation.</p><div class=\"cv-row\"><h4>KoMaStudio</h4><time>8 Android games</time></div><p>I co-founded KoMaStudio with Maxim Omelchenko. I design game mechanics and set acceptance criteria. I use Codex to generate most of the code, review changes in Unity, test on Android, document defects and verify fixes.</p><p>We released eight games on <a href=\"https://www.rustore.ru/catalog/developer/68qmw6r4\" target=\"_blank\" rel=\"noopener noreferrer\">RuStore</a>, including Russian Checkers, Cat and the Deep, and Orbit 2048.</p><div class=\"cv-row\"><h4>Manual testing</h4><time>6 QA reports</time></div><p>I wrote six bug reports covering web interfaces, games and iOS. I checked web accessibility and reproduced issues on a device. Each report includes steps, expected and actual behaviour, severity and priority. I also tested APIs in Postman.</p><div class=\"cv-tools\">Project tools · Git · GitHub · Codex · Unity · Ollama · ComfyUI · AI agents</div><h3>Professional goals</h3><ul><li><b>Workflow automation.</b> I want to build software that saves teams time by processing requests, checking data across systems and generating reports.</li><li><b>Developing a game.</b> Maxim Omelchenko and I are building a vertical slice of our game, a playable demo featuring the core mechanics and a stable game server. In 2027, we plan to apply for and take part in the game prototype competition run by the Internet Development Institute (IRI).</li></ul><h3>Education and languages</h3><div class=\"cv-edu\"><b>2028</b><div>Applied Informatics · SPbSAU, expected graduation</div><b>2020</b><div>Computer Networks · Gubernsky Pedagogical College, Rossosh branch. Computer hardware technician.</div></div><div class=\"cv-tools\">Native Russian · English A2 · Available for remote work and business travel</div><div class=\"cv-foot\"><span>Konstantin Vasiliev</span><span>EN　 /　 2 / 2</span></div></section></article>"};const reports=[{"id": "BUG-OZON-001", "title": {"ru": "\u041d\u0435\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e \u0434\u043e\u0431\u0440\u0430\u0442\u044c\u0441\u044f \u0434\u043e \u0444\u0443\u0442\u0435\u0440\u0430 \u043d\u0430 \u0433\u043b\u0430\u0432\u043d\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435 \u0438\u0437-\u0437\u0430 \u0431\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e\u0439 \u043f\u043e\u0434\u0433\u0440\u0443\u0437\u043a\u0438 \u0442\u043e\u0432\u0430\u0440\u043e\u0432", "en": "The home page footer cannot be reached because products load endlessly"}, "env": {"ru": "Desktop, Windows 11, Ozon web, Microsoft Edge 144.0.3719.82", "en": "Desktop, Windows 11, Ozon web, Microsoft Edge 144.0.3719.82"}, "steps": {"ru": "\u041e\u0442\u043a\u0440\u044b\u0442\u044c \u0433\u043b\u0430\u0432\u043d\u0443\u044e, \u043f\u0440\u043e\u043a\u0440\u0443\u0447\u0438\u0432\u0430\u0442\u044c \u0432\u043d\u0438\u0437, \u0442\u043e\u0432\u0430\u0440\u044b \u043f\u043e\u0434\u0433\u0440\u0443\u0436\u0430\u044e\u0442\u0441\u044f \u0431\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e, \u0444\u0443\u0442\u0435\u0440 \u043d\u0435 \u043f\u043e\u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f", "en": "Open the home page, keep scrolling down, observe products loading endlessly and confirm that the footer never appears"}, "actual": {"ru": "\u0424\u0443\u0442\u0435\u0440 \u043d\u0435\u0434\u043e\u0441\u0442\u0438\u0436\u0438\u043c, \u0441\u043f\u0438\u0441\u043e\u043a \u0442\u043e\u0432\u0430\u0440\u043e\u0432 \u043f\u043e\u0434\u0433\u0440\u0443\u0436\u0430\u0435\u0442\u0441\u044f \u0431\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e.", "en": "The footer is unreachable because the product list keeps loading."}, "expected": {"ru": "\u0414\u043e\u043b\u0436\u043d\u0430 \u0431\u044b\u0442\u044c \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u044c \u043e\u0442\u043a\u0440\u044b\u0442\u044c \u0444\u0443\u0442\u0435\u0440: \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u043f\u043e\u0434\u0433\u0440\u0443\u0437\u043e\u043a, \u043a\u043d\u043e\u043f\u043a\u0430 \u00ab\u043f\u043e\u043a\u0430\u0437\u0430\u0442\u044c \u0435\u0449\u0451\u00bb \u0438\u043b\u0438 \u043a\u043e\u043d\u0435\u0446 \u0441\u043f\u0438\u0441\u043a\u0430.", "en": "Visitors should be able to reach the footer through a loading limit, a Show more action or the end of the list."}, "severity": "Minor", "priority": "Low", "links": [{"label": {"ru": "\u0412\u0438\u0434\u0435\u043e \u0438 \u0440\u0435\u043f\u043e\u0440\u0442", "en": "Video and report"}, "url": "https://drive.google.com/file/d/1jEu2kJlYLWOft8q9DPNHqKZbT7wck9tQ/view"}]}, {"id": "BUG-OZON-A11Y-001", "title": {"ru": "\u0412 \u0440\u0435\u0436\u0438\u043c\u0435 \u0434\u043b\u044f \u0441\u043b\u0430\u0431\u043e\u0432\u0438\u0434\u044f\u0449\u0438\u0445 \u0447\u0430\u0441\u0442\u044c \u0442\u0435\u043a\u0441\u0442\u0430 \u043d\u0435 \u0443\u0432\u0435\u043b\u0438\u0447\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u0432 FAQ, \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0435, \u0432\u043e\u0437\u0432\u0440\u0430\u0442\u0435 \u0438 \u043e\u043f\u043b\u0430\u0442\u0435", "en": "Some FAQ, delivery, returns and payment text does not scale in low-vision mode"}, "env": {"ru": "Desktop, Windows 11, Ozon web, Microsoft Edge 144.0.3719.82", "en": "Desktop, Windows 11, Ozon web, Microsoft Edge 144.0.3719.82"}, "actual": {"ru": "\u0427\u0430\u0441\u0442\u044c \u0442\u0435\u043a\u0441\u0442\u0430 \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u043c\u0435\u043b\u043a\u043e\u0439, \u043d\u0430 \u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0445 \u0440\u0430\u0437\u0434\u0435\u043b\u0430\u0445 \u0440\u0430\u0437\u043c\u0435\u0440 \u0448\u0440\u0438\u0444\u0442\u0430 \u0441\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439.", "en": "Some text stays small and linked sections keep the default font size."}, "expected": {"ru": "\u0412 \u0440\u0435\u0436\u0438\u043c\u0435 \u0434\u043b\u044f \u0441\u043b\u0430\u0431\u043e\u0432\u0438\u0434\u044f\u0449\u0438\u0445 \u0448\u0440\u0438\u0444\u0442 \u0434\u043e\u043b\u0436\u0435\u043d \u0431\u044b\u0442\u044c \u0443\u0432\u0435\u043b\u0438\u0447\u0435\u043d \u0438 \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u0442\u044c\u0441\u044f \u0432 \u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0445 \u0440\u0430\u0437\u0434\u0435\u043b\u0430\u0445.", "en": "Low-vision mode should increase the font size and preserve it across linked sections."}, "severity": "Critical", "priority": "Medium", "links": []}, {"id": "BUG-OZON-A11Y-002", "title": {"ru": "\u041f\u0440\u0438 \u043e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0438 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0439 \u0441\u0435\u0440\u044b\u0435 \u0431\u043b\u043e\u043a\u0438 \u043f\u0435\u0440\u0435\u043a\u0440\u044b\u0432\u0430\u044e\u0442 \u0442\u0435\u043a\u0441\u0442 \u0432 \u0440\u0435\u0436\u0438\u043c\u0435 \u0434\u043b\u044f \u0441\u043b\u0430\u0431\u043e\u0432\u0438\u0434\u044f\u0449\u0438\u0445", "en": "Grey placeholders cover text when images are disabled in low-vision mode"}, "env": {"ru": "Desktop, Windows 11, Ozon web, Microsoft Edge 144.0.3719.82", "en": "Desktop, Windows 11, Ozon web, Microsoft Edge 144.0.3719.82"}, "actual": {"ru": "\u0421\u0435\u0440\u044b\u0435 \u043f\u043b\u0435\u0439\u0441\u0445\u043e\u043b\u0434\u0435\u0440\u044b \u043f\u0435\u0440\u0435\u043a\u0440\u044b\u0432\u0430\u044e\u0442 \u0442\u0435\u043a\u0441\u0442, \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u043b\u043e\u0445\u043e \u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f.", "en": "Grey placeholders overlap the text and make the page difficult to read."}, "expected": {"ru": "\u041f\u0440\u0438 \u043e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0438 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0439 \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u044b \u043d\u0435 \u0434\u043e\u043b\u0436\u043d\u044b \u043f\u0435\u0440\u0435\u043a\u0440\u044b\u0432\u0430\u0442\u044c \u0442\u0435\u043a\u0441\u0442.", "en": "Disabling images should not cause any element to overlap text."}, "severity": "Critical", "priority": "Medium", "links": []}, {"id": "BUG-GAME-001", "title": {"ru": "\u0411\u043b\u0438\u0436\u043d\u0438\u0439 \u0431\u043e\u0439: \u0443\u0440\u043e\u043d \u043f\u0440\u043e\u0445\u043e\u0434\u0438\u0442 \u0432\u043d\u0435 \u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u043e\u0439 \u0434\u0438\u0441\u0442\u0430\u043d\u0446\u0438\u0438 \u0438 \u043f\u043e \u0432\u044b\u0441\u043e\u0442\u0435", "en": "Melee damage lands outside the allowed distance and vertical range"}, "env": {"ru": "Windows 11, .kkrieger beta", "en": "Windows 11, .kkrieger beta"}, "steps": {"ru": "\u041f\u043e\u0434\u043e\u0439\u0442\u0438 \u043a \u043f\u0440\u043e\u0442\u0438\u0432\u043d\u0438\u043a\u0443, \u043e\u0442\u043e\u0439\u0442\u0438 \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u043d\u0430 1 \u043c \u0438 \u0430\u0442\u0430\u043a\u043e\u0432\u0430\u0442\u044c. \u0417\u0430\u0442\u0435\u043c \u0432\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u043f\u043e\u043b\u0451\u0442 \u043a\u043b\u0430\u0432\u0438\u0448\u0435\u0439 Y, \u043f\u043e\u0434\u043d\u044f\u0442\u044c\u0441\u044f \u043d\u0430 1-2 \u043c \u043d\u0430\u0434 \u043f\u0440\u043e\u0442\u0438\u0432\u043d\u0438\u043a\u043e\u043c \u0438 \u0430\u0442\u0430\u043a\u043e\u0432\u0430\u0442\u044c \u0441\u043d\u043e\u0432\u0430", "en": "Approach an enemy, move about 1 m away and attack. Then enable flight with Y, move 1-2 m above the enemy and attack again"}, "actual": {"ru": "\u0423\u0440\u043e\u043d \u043f\u0440\u043e\u0445\u043e\u0434\u0438\u0442 \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0441 1 \u043c \u0438 \u043f\u043e \u0432\u044b\u0441\u043e\u0442\u0435, \u0433\u0434\u0435 \u0432\u0438\u0437\u0443\u0430\u043b\u044c\u043d\u043e \u0430\u0442\u0430\u043a\u0430 \u043d\u0435 \u0434\u043e\u0441\u0442\u0430\u0451\u0442.", "en": "Damage lands from about 1 m away and at a height the attack animation cannot visually reach."}, "expected": {"ru": "\u0423\u0440\u043e\u043d \u0434\u043e\u043b\u0436\u0435\u043d \u043f\u0440\u043e\u0445\u043e\u0434\u0438\u0442\u044c \u0442\u043e\u043b\u044c\u043a\u043e \u0432 \u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u043e\u043c \u0440\u0430\u0434\u0438\u0443\u0441\u0435 \u0431\u043b\u0438\u0436\u043d\u0435\u0439 \u0430\u0442\u0430\u043a\u0438 \u0438 \u043f\u0440\u0438 \u043a\u043e\u0440\u0440\u0435\u043a\u0442\u043d\u043e\u0439 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0435 \u0432\u044b\u0441\u043e\u0442\u044b.", "en": "Damage should land only inside the allowed melee radius and vertical range."}, "severity": "Major", "priority": "High", "links": []}, {"id": "TC-CV-001", "title": {"ru": "Coin Value: \u0432\u0438\u0437\u0443\u0430\u043b\u044c\u043d\u0430\u044f \u043f\u043e\u0442\u0435\u0440\u044f \u043e\u0441\u0442\u0430\u0442\u043a\u0430 \u043f\u0440\u0438 \u043e\u043a\u0440\u0443\u0433\u043b\u0435\u043d\u0438\u0438 \u0431\u0430\u043b\u0430\u043d\u0441\u0430", "en": "Coin Value: the balance remainder appears to be lost after rounding"}, "actual": {"ru": "\u041f\u0440\u0438 \u0443\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u0438\u0438 Coin Value \u0431\u0430\u043b\u0430\u043d\u0441 \u043e\u043a\u0440\u0443\u0433\u043b\u044f\u0435\u0442\u0441\u044f \u0432\u043d\u0438\u0437, \u043e\u0441\u0442\u0430\u0442\u043e\u043a \u043c\u0435\u043d\u044c\u0448\u0435 Coin Value \u043d\u0435 \u043e\u0442\u043e\u0431\u0440\u0430\u0436\u0430\u0435\u0442\u0441\u044f.", "en": "Increasing Coin Value rounds the balance down and hides any remainder below the current Coin Value."}, "expected": {"ru": "\u041f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044c \u0434\u043e\u043b\u0436\u0435\u043d \u0432\u0438\u0434\u0435\u0442\u044c \u043f\u043e\u043b\u043d\u044b\u0439 \u0431\u0430\u043b\u0430\u043d\u0441, \u0430 \u0440\u0435\u0430\u043b\u044c\u043d\u0430\u044f \u0446\u0435\u043d\u043d\u043e\u0441\u0442\u044c Balance \u00d7 Coin Value \u043d\u0435 \u0434\u043e\u043b\u0436\u043d\u0430 \u0432\u0438\u0437\u0443\u0430\u043b\u044c\u043d\u043e \u0442\u0435\u0440\u044f\u0442\u044c\u0441\u044f.", "en": "The complete balance should remain visible and the real Balance \u00d7 Coin Value amount should not appear to be lost."}, "severity": "Critical", "priority": "Medium", "note": {"ru": "\u0421\u0441\u044b\u043b\u043a\u0430 \u043d\u0430 \u043f\u0440\u043e\u0434\u0443\u043a\u0442 \u043d\u0435 \u043f\u0443\u0431\u043b\u0438\u043a\u0443\u0435\u0442\u0441\u044f \u043f\u043e \u0441\u043e\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u044f\u043c \u043a\u043e\u043d\u0444\u0438\u0434\u0435\u043d\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u0438. \u0417\u0434\u0435\u0441\u044c \u043e\u043f\u0438\u0441\u0430\u043d\u044b \u0441\u0446\u0435\u043d\u0430\u0440\u0438\u0439 \u0438 \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442.", "en": "The product link is not published for confidentiality reasons. The scenario and result are documented here."}, "links": []}, {"id": "BUG-IOS-001", "title": {"ru": "\u041f\u043e\u0441\u043b\u0435 \u00ab\u0418\u0433\u043d\u043e\u0440\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043d\u0430 \u0441\u0435\u0433\u043e\u0434\u043d\u044f\u00bb \u0437\u0432\u0443\u043a \u0432 \u0432\u0438\u0434\u0435\u043e \u043d\u0435 \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442\u0441\u044f \u0441\u0440\u0430\u0437\u0443", "en": "Video audio does not return immediately after Ignore for Today"}, "env": {"ru": "iPhone XR, iOS 18.7.3, \u0440\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0439 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c \u0438 Screen Time \u0432\u043a\u043b\u044e\u0447\u0435\u043d\u044b", "en": "iPhone XR, iOS 18.7.3, parental controls and Screen Time enabled"}, "steps": {"ru": "\u0421\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0432\u0438\u0434\u0435\u043e, \u0434\u043e\u0436\u0434\u0430\u0442\u044c\u0441\u044f \u043e\u043a\u043d\u0430 Screen Time, \u043d\u0430\u0436\u0430\u0442\u044c \u00ab\u0418\u0433\u043d\u043e\u0440\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043d\u0430 \u0441\u0435\u0433\u043e\u0434\u043d\u044f\u00bb \u0438 \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u044c \u043f\u0440\u043e\u0441\u043c\u043e\u0442\u0440", "en": "Play a video, wait for the Screen Time prompt, tap Ignore for Today and continue playback"}, "actual": {"ru": "\u0417\u0432\u0443\u043a \u0438\u0441\u0447\u0435\u0437\u0430\u0435\u0442 \u0438 \u0441\u0430\u043c \u043d\u0435 \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442\u0441\u044f. \u041f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 \u043e\u0436\u0438\u0434\u0430\u043d\u0438\u0435, \u043f\u0430\u0443\u0437\u0430, \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u044b\u0439 \u0437\u0430\u043f\u0443\u0441\u043a \u0438\u043b\u0438 \u043f\u0435\u0440\u0435\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u0432\u0438\u0434\u0435\u043e.", "en": "Audio disappears and does not return on its own. Waiting, pausing, resuming or switching videos may restore it."}, "expected": {"ru": "\u0417\u0432\u0443\u043a \u0434\u043e\u043b\u0436\u0435\u043d \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0430\u0442\u044c \u0440\u0430\u0431\u043e\u0442\u0430\u0442\u044c \u0441\u0440\u0430\u0437\u0443 \u043f\u043e\u0441\u043b\u0435 \u0437\u0430\u043a\u0440\u044b\u0442\u0438\u044f \u0441\u0438\u0441\u0442\u0435\u043c\u043d\u043e\u0433\u043e \u043e\u043a\u043d\u0430.", "en": "Audio should continue immediately after the system prompt is dismissed."}, "severity": "Major", "priority": "Medium", "links": [{"label": {"ru": "\u0412\u0438\u0434\u0435\u043e", "en": "Video"}, "url": "https://cloud.mail.ru/public/3WP2/Wme8SrRUe"}]}];const assets={"about-1.webp": "assets/card/about-1.webp?v=1509c801ee", "agents-workflows.webp": "assets/card/agents-workflows.webp?v=83b58577d8", "ai-foundations.webp": "assets/card/ai-foundations.webp?v=8b58967d1d", "game0.png": "assets/card/game0.png?v=28a985e2bb", "game1.png": "assets/card/game1.png?v=83093a6296", "game2.png": "assets/card/game2.png?v=48d2721286", "game3.png": "assets/card/game3.png?v=363576a808", "game4.png": "assets/card/game4.png?v=b7684e6f46", "game5.png": "assets/card/game5.png?v=5684e2986c", "game6.png": "assets/card/game6.png?v=32511a3adb", "game7.png": "assets/card/game7.png?v=75b7ef2c11", "konstantin-hero.webp": "assets/card/konstantin-hero.webp?v=b074f2513d", "test-automation-foundation.png": "assets/card/test-automation-foundation.png?v=2839e0f0e8", "Konstantin_Vasiliev_CV_RU.pdf": "cv/Konstantin_Vasiliev_CV_RU.pdf?v=0e8c5b0557", "Konstantin_Vasiliev_CV_EN.pdf": "cv/Konstantin_Vasiliev_CV_EN.pdf?v=cf64245c43"};
+const games=[["Mellstroy Кликер или Мелстрой Clicker", "https://www.rustore.ru/catalog/app/com.mellstroy.clicker", "assets/game0.png"], ["Бесплатные Шашки для двоих без интернета и AI.", "https://www.rustore.ru/catalog/app/com.koma.russiancheckers", "assets/game1.png"], ["Уход за кожей — дави прыщи", "https://www.rustore.ru/catalog/app/studio.koma.facespa", "assets/game2.png"], ["Мем Кликер: кубический арсенал", "https://www.rustore.ru/catalog/app/studio.koma.memeclicker", "assets/game3.png"], ["Сокровища планет", "https://www.rustore.ru/catalog/app/studio.koma.planettrisaurus", "assets/game4.png"], ["Мышиное царство", "https://www.rustore.ru/catalog/app/studio.koma.mousekingdom", "assets/game5.png"], ["Кот и глубина", "https://www.rustore.ru/catalog/app/studio.koma.catdepth", "assets/game6.png"], ["Орбита 2048", "https://www.rustore.ru/catalog/app/studio.koma.orbit2048", "assets/game7.png"]];
+const $=q=>document.querySelector(q)
+const stack=$('.stack'),stage=$('main'),dialog=$('dialog'),panel=$('#panel')
+const langs=new URLSearchParams(location.search)
+let lang=langs.get('lang')==='en'?'en':'ru'
+const l=(ru,en)=>lang==='en'?en:ru
+const mail='aniyurotaxo084@gmail.com'
+const title=()=>l('Константин Васильев','Konstantin Vasiliev')
+const role=()=>l('Разработчик игр и приложений','Game & App Developer')
+const labels=()=>l(['Главная','Обо мне','Опыт','Проекты','QA','Сертификаты','Контакты'],['Home','About','Experience','Projects','QA','Certificates','Contact'])
+const handle='KonstantinV_AI'
+const telegram='https://t.me/'+handle
+const certificates=[
+ ['ai-foundations.webp','Основы ИИ','AI Foundations'],
+ ['agents-workflows.webp','Агенты и рабочие процессы','Agents and Workflows'],
+ ['test-automation-foundation.png','Основы автоматизации тестирования','Test Automation Foundations']
+]
+const short=()=>l(['Мелстрой Кликер','Русские шашки','Уход за кожей','Мем Кликер','Сокровища планет','Мышиное царство','Кот и глубина','Орбита 2048'],['Mellstroy Clicker','Russian Checkers','Skin Care','Meme Clicker','Planet Treasures','Mouse Kingdom','Cat and the Deep','Orbit 2048'])
+const order=[6,7,5,1,3,4,0,2]
+const arrow=(direction='')=>`<svg class="arrow ${direction}" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>`
+const symbol=paths=>`<svg width="32" height="32" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths}</svg>`
+const glyph=[
+ '',
+ '<path d="M11 7h10q5 0 6 6l2 9c.8 5-4 5-6 2l-3-4h-8l-3 4c-2 3-6.8 3-6-2l2-9q1-6 6-6zM8 14h6m-3-3v6"/><circle cx="20" cy="15.5" r=".55"/><circle cx="23" cy="12" r=".55"/>',
+ '<rect x="3" y="5" width="26" height="22" rx="4"/><path d="M3 11h26M8 8h1m3 0h1m0 8-3 3 3 3m6-6 3 3-3 3"/>',
+ '<rect x="3" y="9" width="26" height="18" rx="3"/><path d="M11 9V7a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v2M3 15q13 6 26 0m-13 1v4"/>',
+ '<rect x="3" y="5" width="26" height="20" rx="3"/><circle cx="21" cy="18" r="4"/><path d="M8 11h15M8 16h6M8 20h3m8 2-1 7 3-2 3 2-1-7"/>',
+ '<rect x="3" y="6" width="26" height="20" rx="3"/><path d="m4 8 11 9h2L28 8"/>'
+]
+const button=(key,text,cl='alt')=>`<button data-panel="${key}" aria-haspopup="dialog" class="${cl}">${text}${arrow()}</button>`
+const jump=(i,text,cl='',add='')=>`<button class="${cl}" data-jump="${i}">${text}${add}</button>`
+const ext=(url,content,cl='alt')=>`<a href="${url}" rel="noopener noreferrer" target="_blank" class="${cl}">${content}${arrow()}</a>`
+const icon=i=>`<img alt="" src="${assets['game'+i+'.png']}">`
+const studio='https://kezerio.github.io/'
+const actionRow=content=>'<div class="actions">'+content+'</div>'
+const listCert=()=>certificates.map(([src,ru,en],i)=>`<button class="diploma" data-panel="cert${i}" aria-haspopup="dialog"><img src="${assets[src]}" alt=""><span>${l(ru,en)}</span></button>`).join('')
+const person='<circle cx="16" cy="10" r="5"/><path d="M6 27v-3a10 7 0 0 1 20 0v3"/>'
+const qaMark='<circle cx="14" cy="14" r="10"/><path d="m21 21 7 7M9 14l3.5 3.5L19 11"/>'
+const cv=(cl,compact=false)=>{
+ const file='Konstantin_Vasiliev_CV_'+lang.toUpperCase()+'.pdf'
+ const label=l('Скачать CV','Download CV')
+ return `<a class="${cl}" download="${file}" href="${assets[file]}" aria-label="${label} · PDF" title="${label} · PDF">${compact?'':label}${arrow('down')}</a>`
+}
+const employers=()=>[
+ ['telphin',l('Телфин','Telphin'),l('08.2024 — сейчас','Aug 2024 — present'),l('Настраиваю телефонию для бизнеса и интеграции с CRM','I help businesses set up phone systems and connect them to their CRM.')],
+ ['er',l('ЭР-Телеком','ER-Telecom'),'10.2022 — 05.2024',l('Помогал абонентам восстановить интернет, ТВ и телефонную связь','I restored home internet, TV and phone services for subscribers.')]
+]
+function sections(){
+ return [
+ ['profile',l('Техподдержка · QA','Tech support · QA'),null,
+  `<h1>${title().replace(' ','<br>')}</h1><p>${role()}</p>`,
+  jump(3,l('Проекты','View work'),'main',arrow())+button('feedback',l('Написать','Message me'))],
+ ['about',l('Профиль','Profile'),person,
+  `<h2>${l('Обо мне','About me')}</h2><p>${l('Мне нравится разбираться, почему что-то не работает, и объяснять решение так, чтобы человек мог повторить его сам.','I like finding out why something broke and explaining the fix so someone can repeat it on their own.')}</p><p>${l('В свободное время создаю программы и игры с Codex. Люблю момент, когда идею уже можно проверить в первой сборке.','In my spare time I build software and games with Codex. My favourite part is trying out an idea in the first working build.')}</p>`,
+  button('cv',l('Смотреть CV','View CV'),'main')+cv('alt')],
+ ['experience',l('Более 4 лет в поддержке','4+ years in support'),glyph[3],
+  `<h2>${l('Опыт работы','Experience')}</h2><div class="jobs">${employers().map(([key,name,time,what])=>`<button class="job" data-panel="${key}" aria-haspopup="dialog"><span class="line"><strong>${name}</strong><small>${time}</small></span><span class="descr">${what}</span>${arrow()}</button>`).join('')}</div>`,
+  ''],
+ ['projects','Android · RuStore',glyph[1],
+  `<h2>KoMaStudio</h2><p>${l('Мы с Максимом Омельченко основали студию и выпустили 8 игр для Android.','Maxim Omelchenko and I co-founded the studio and released 8 Android games.')}</p>
+  <div class="icons">${order.map(i=>`<a aria-label="${short()[i]}" target="_blank" rel="noopener noreferrer" href="${games[i][1]}">${icon(i)}</a>`).join('')}</div>`,
+  button('games',l('Все игры','All games'),'main')+ext(studio+'?lang='+lang,l('Сайт студии','Visit studio'))],
+ ['qa',l('Проектная практика','Independent projects'),qaMark,
+  `<h2>${l('QA-проекты','QA projects')}</h2><p>${l('Нашёл и описал шесть ошибок на сайтах, в играх и на iPhone. Например, выяснил, когда в видео пропадает звук и как его вернуть.','I documented six issues across websites, games and iOS. In one case I identified when a video lost its sound and how to restore it.')}</p><p>${l('В каждом отчёте есть шаги для проверки, ожидаемый и фактический результат. Также тестировал API в Postman.','Each report includes steps to reproduce the issue and the expected and actual results. I also tested APIs in Postman.')}</p>`,
+  button('cases',l('Все 6 кейсов','All 6 cases'),'main')],
+ ['learning',l('Обучение','Education'),glyph[4],
+  `<h2>${l('Сертификаты','Certificates')}</h2><div class="diplomas">${listCert()}</div>`,''],
+ ['contact',l('Обратная связь','Get in touch'),glyph[5],
+  `<h2>${l('Контакты','Contact')}</h2><div class="contacts"><button class="address" data-copy title="${l('Скопировать почту','Copy email')}"><span>${mail}</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16H4q-1 0-1-2V5q0-2 2-2h9q2 0 2 2v1"/></svg><i class="sr">${l('Скопировать почту','Copy email')}</i></button>${ext(telegram,'Telegram · @'+handle,'tg')}</div>`,
+  button('feedback',l('Написать','Message me'),'main')+button('cv',l('Смотреть CV','View CV'))+cv('save-icon',true)]
+ ]
+}
+function populate(){
+ document.documentElement.lang=lang
+ document.title=title()+' · '+role()
+ $('#brand span').textContent=l('Портфолио','Portfolio')
+ $('#brand').setAttribute('aria-label',labels()[0])
+ $('nav').innerHTML=labels().map((name,i)=>i?jump(i,name):'').join('')
+ $('#menu').setAttribute('aria-label',l('Меню','Menu'))
+ $('nav').setAttribute('aria-label',l('Разделы','Sections'))
+ document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang))
+ stack.innerHTML=sections().map(([id,eyebrow,mark,body,links],i)=>`<section class="card" id="${id}" aria-label="${labels()[i]}" inert>
+ <div class="inner"><div class="line top">${i?'<div class="symbol">'+symbol(mark)+'</div>':'<img class="face" alt="" src="'+assets['konstantin-hero.webp']+'">'}${id==='contact'?jump(0,l('В начало','Back to start'),'home-link',arrow('up')):id==='about'?button('skills',l('Как я работаю','How I work'),'work-link'):'<span class="meta">'+eyebrow+'</span>'}</div>
+ <div class="core">${body}</div>${links?actionRow(links):''}${i===1?'<img class="portrait" alt="" src="'+assets['about-1.webp']+'">':''}</div></section>`).join('')
+}
 
-  <aside class="humanizm-menu" id="humanizm-menu" data-menu aria-hidden="true">
-    <div class="humanizm-menu__meta"><span>KV / 2026</span><span data-i18n="menuHint">Лёгкое меню. Всё важное в одном маршруте.</span></div>
-    <nav aria-label="Основная навигация" data-i18n-aria="navLabel">
-      <a href="#experience"><span>01</span><b data-i18n="navExperience">Опыт</b></a>
-      <a href="#proof"><span>02</span><b data-i18n="navProof">Проекты</b></a>
-      <a href="#skills"><span>03</span><b data-i18n="navSkills">Навыки</b></a>
-      <a href="#about"><span>04</span><b data-i18n="navAbout">Обо мне</b></a>
-      <a href="#learning"><span>05</span><b data-i18n="navLearning">Обучение</b></a>
-      <a href="#contact"><span>06</span><b data-i18n="navContact">Контакт</b></a>
-    </nav>
-    <div class="humanizm-menu__footer"><span data-i18n="menuStatus">Санкт-Петербург. Готов к релокации.</span><a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a></div>
-  </aside>
 
-  <main id="main">
-    <section class="fusion-hero fusion-section humanizm-hero" data-fusion-tone="cream">
-      <p class="fusion-hero__note">AI PRODUCT · QA · SUPPORT<br />SAINT PETERSBURG / OPEN TO RELOCATION</p>
-      <h1 class="fusion-hero__headline reveal" aria-label="Quality with a human pulse">
-        <span class="fusion-word fusion-word--ink">QUALITY</span>
-        <span class="fusion-word fusion-word--lilac">WITH A</span>
-        <span class="fusion-word fusion-word--lime">HUMAN</span>
-        <span class="fusion-word fusion-word--coral">PULSE.</span>
-      </h1>
-      <div class="fusion-hero__portrait reveal" data-fusion-portrait>
-        <div class="fusion-photo-shape" aria-hidden="true"></div>
-        <img src="images/konstantin-hero.webp" alt="Константин Васильев" data-i18n-alt="portraitAlt" />
-        <span class="fusion-photo-tag">KONSTANTIN<br />VERIFIED</span>
-      </div>
-      <div class="fusion-hero__bottom final-hero-copy humanizm-hero__copy">
-        <div>
-          <strong data-i18n="heroRole">AI PRODUCT SPECIALIST / AI-ASSISTED QA</strong>
-          <p data-i18n="heroLead">Технический специалист с 4-летним опытом диагностики инцидентов и сопровождения интеграций. Воспроизвожу ошибки, проверяю пользовательские сценарии и готовлю технические задачи для инженеров. Параллельно развиваю Web/API и AI-assisted проекты: выпустил две Android-игры, собрал QA API Lab и публичные QA-кейсы.</p>
-        </div>
-        <a href="#experience"><span data-i18n="heroCta">Смотреть опыт</span> ↓</a>
-      </div>
-    </section>
+const detail=(title,body)=>`<h3>${title}</h3><p>${body}</p>`
+const textFor=x=>typeof x==='string'?x:x?.[lang]||''
+const safe=x=>textFor(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function jobInfo(tel){
+ const [,name,dates]=employers()[tel?0:1]
+ const role=tel?l('Специалист первой линии поддержки, высшая категория','First-line support specialist, highest grade'):l('Специалист технической поддержки первой группы','First-line technical support specialist')
+ const about=tel?l('Телфин — оператор облачной телефонии для бизнеса. Помогаю компаниям настроить виртуальную АТС, голосовое меню, переадресацию и интеграции с amoCRM, Битрикс24 и YCLIENTS.','Telphin provides cloud phone systems for businesses. I help companies set up virtual PBXs, voice menus, call forwarding and integrations with amoCRM, Bitrix24 and YCLIENTS.'):l('ЭР-Телеком — провайдер интернета, телевидения и телефонии. Помогал абонентам по телефону восстановить подключение и настроить домашнее оборудование.','ER-Telecom provides home internet, television and phone services. I walked subscribers through restoring connections and setting up equipment over the phone.')
+ const stats=tel?[[ '≈50',l('заявок в день','tickets a day')],['≈20',l('звонков в день','calls a day')],['4–6',l('стажёров и коллег консультирую','trainees and colleagues I advise')]]:[[l('≈120','≈120'),l('звонков за смену','calls per shift')],[l('до 200','Up to 200'),l('обращений при авариях','requests during major outages')]]
+ const work=tel?[
+  [l('Как возвращаю связь','Restoring calls'),l('Если у клиента не проходят звонки, уточняю, кто кому звонил и в какое время. Нахожу вызов в журнале, проверяю маршрут и регистрацию телефона. Исправляю настройки и прошу клиента сделать контрольный звонок.','If calls fail, I ask who called whom and when. I find the call in the log, check routing and phone registration, correct the settings and ask the customer to make a test call.')],
+  [l('Примеры из работы','Two cases I resolved'),l('У одного клиента за три минуты нашёл двойную SIP-регистрацию. Удалили дубликат, и интеграция заработала. Другому клиенту помог принимать звонки на Huawei, настроив Zoiper вместо приложения, которое не запускалось.','I found a duplicate SIP registration in about three minutes. Removing it restored the integration. For a customer whose calling app would not start on Huawei, I configured Zoiper and restored incoming calls.')],
+  [l('Когда подключаю инженеров','When I involve engineering'),l('Большинство обращений закрываю сам. Если нахожу ошибку в сервисе, воспроизвожу её и оформляю задачу. Указываю условия, шаги, ожидаемый и фактический результат, прикладываю результаты проверок. Если есть временное решение, объясняю его клиенту.','I handle most tickets myself. When I find a service defect, I reproduce it and write a ticket with the conditions, steps, expected and actual results, and supporting evidence. If there is a workaround, I walk the customer through it.')]
+ ]:[
+  [l('Как находил причину','How I diagnosed faults'),l('Сначала выяснял, пропала ли связь на всех устройствах. Проверял IP-настройки и подключение роутера, помогал заново настроить Wi-Fi, ТВ-приставку или телефонный шлюз. Вместе с абонентом проверял, что услуга снова работает.','I first checked whether all devices were affected. I reviewed IP and router settings and helped customers reconfigure Wi-Fi, set-top boxes or phone gateways. We then confirmed that service was back.')],
+  [l('Работа с обращениями','Handling tickets'),l('Записывал симптомы и результаты диагностики в WebARM и Jira. Если нужна была помощь другой группы, передавал ей историю обращения и список выполненных проверок. Помогал стажёрам разбирать типовые ситуации.','I logged symptoms and diagnostic results in WebARM and Jira. When another team needed to get involved, I shared the ticket history and completed checks. I helped trainees work through common issues.')]
+ ]
+ return [name,`<div class="detail"><small>${dates}</small>${detail(role,about)}<div class="figures">${stats.map(([count,label])=>`<div><b>${count}</b>${label}</div>`).join('')}</div>${work.map(([heading,body])=>detail(heading,body)).join('')}</div>`]
+}
+const caseNames=()=>l(['Ozon · До подвала сайта не добраться','Ozon · Текст не увеличивается','Ozon · Заглушки перекрывают текст','.kkrieger · Удар вне зоны досягаемости','Coin Value · Остаток баланса скрыт','iOS · Пропадает звук в видео'],['Ozon · Unreachable footer','Ozon · Text fails to resize','Ozon · Placeholders cover text','.kkrieger · Attacks out of reach','Coin Value · Hidden balance','iOS · Missing video sound'])
+function report(i){
+ const item=reports[i]
+ const steps=item.steps||({
+  'BUG-OZON-A11Y-001':l('Включить версию для слабовидящих и увеличить шрифт. Перейти в разделы помощи, доставки, возврата и оплаты.','Enable the low-vision mode, increase the font size and visit the FAQ, delivery, returns and payment pages.'),
+  'BUG-OZON-A11Y-002':l('В режиме для слабовидящих отключить изображения и проверить текст рядом с заглушками.','In low-vision mode, disable images and check the text next to the placeholders.'),
+  'TC-CV-001':l('Записать баланс, увеличить стоимость монеты и сравнить отображаемый остаток с исходным значением.','Record the balance, increase the coin value and compare the displayed balance with the original amount.')
+ })[item.id]
+ const list=[[l('Окружение','Environment'),item.env],[l('Как повторить','Steps to reproduce'),steps],[l('Ожидалось','Expected'),item.expected],[l('Получилось','Actual'),item.actual]]
+ const more=item.links.map(link=>ext(link.url,safe(link.label),'feedback')).join('')
+ return [item.id,`<article class="detail"><small>${l('Серьёзность','Severity')} · ${safe(item.severity)}　${l('Приоритет','Priority')} · ${safe(item.priority)}</small><h2>${safe(item.title)}</h2>${list.filter(([,body])=>body).map(([label,body])=>detail(label,safe(body))).join('')}${item.note?'<p class="note">'+safe(item.note)+'</p>':''}${more}</article>`]
+}
+function contentFor(key){
+ switch(key){
+  case 'cv':return [l('Резюме','Résumé'),resumes[lang]]
+  case 'feedback':return [l('Написать мне','Message me'),feedbackForm()]
+  case 'menu':return [l('Разделы','Sections'),'<div class="routes">'+labels().map((n,i)=>jump(i,n,'route',arrow('right'))).join('')+'</div>']
+  case 'telphin':case 'er':return jobInfo(key==='telphin')
+  case 'skills':return [l('Как я работаю','How I work'),'<div class="detail">'+
+   detail(l('Помогаю клиенту решить задачу','Helping the customer'),l('Уточняю, что человек хотел сделать и на каком шаге возникла проблема. Например, если звонок не попал в CRM, сверяю запись в журнале АТС с настройками интеграции. Исправляю причину и вместе с клиентом проверяю результат.','I ask what the customer wanted to do and where it went wrong. If a call is missing from their CRM, I compare the PBX log with the integration settings. I fix the issue and verify the result with them.'))+
+   detail(l('Описываю сложные случаи','Documenting complex cases'),l('Большинство обращений решаю самостоятельно. В редких случаях, когда нужна доработка сервиса, составляю задачу для инженеров. Записываю шаги, добавляю примеры и объясняю, как ошибка мешает клиенту работать.','I resolve most issues independently. On the rare occasions when the service needs a change, I write an engineering ticket with steps, examples and the impact on the customer.'))+
+   detail(l('Создаю программы и игры','Building software and games'),l('Продумываю, как человек будет пользоваться программой или играть. Описываю задачу для Codex, собираю рабочую версию и сам прохожу сценарии. Если нахожу ошибку, оформляю кейс и после исправления повторяю проверку.','I plan how someone will use the software or play the game. I write a task for Codex, build a working version and test each flow. When I find a bug, I document the case and retest the fix.'))+'</div>']
+  case 'games':return ['KoMaStudio','<p>'+l('Мы с Максимом Омельченко основали KoMaStudio. Я придумываю игровые механики, ставлю задачи Codex и проверяю сборки на Android. Нажмите на игру, чтобы открыть её в RuStore.','I co-founded KoMaStudio with Maxim Omelchenko. I design game mechanics, guide Codex and test Android builds. Select a game to see it on RuStore.')+'</p><div class="library">'+order.map(i=>ext(games[i][1],icon(i)+'<span>'+short()[i]+'</span>','game')).join('')+'</div>']
+  case 'cases':return [l('QA-кейсы','QA cases'),'<div class="routes report-list">'+caseNames().map((n,i)=>button('case'+i,n,'route')).join('')+'</div>']
+ }
+ if(/^case[0-5]$/.test(key))return report(+key.at(-1))
+ if(/^cert[0-2]$/.test(key)){
+  const [src,ru,en]=certificates[+key.at(-1)]
+  return [l(ru,en),`<img alt="${l(ru,en)}" class="large" src="${assets[src]}">`]
+ }
+}
 
-    <div class="fusion-marquee fusion-marquee--dark" data-marquee aria-hidden="true"><div data-marquee-track><span data-marquee-item>INCIDENT → CONTEXT → HYPOTHESIS → EVIDENCE → RETEST →</span></div></div>
+function feedbackForm(){
+ return `<form id="feedback" action="https://formsubmit.co/ajax/${mail}" method="post" enctype="multipart/form-data">
+ <div class="to">${l('Кому','To')} · ${mail}</div>
+ <div class="pair"><label>${l('Имя','Name')}<input name="name" autocomplete="name" type="text" required maxlength="30" pattern=".*\\S.*"></label><label>${l('Почта для ответа','Reply email')}<input name="email" type="email" autocomplete="email" maxlength="254" required></label></div>
+ <label>${l('Сообщение','Message')}<textarea required name="message" rows="4" maxlength="3000"></textarea></label>
+ <label class="file">${l('Файл по желанию · до 10 МБ','Optional file · up to 10 MB')}<input type="file" name="attachment" accept=".pdf,.png,.jpg,.jpeg,.webp,.txt,.doc,.docx"></label>
+ <label class="consent"><input type="checkbox" required name="privacy_consent" value="yes"><span>${l('Согласен на передачу указанных данных и файла через FormSubmit на электронную почту для ответа.','I agree to send my details, message and any attached file through FormSubmit by email for a reply.')}</span></label>
+ <div class="send"><button class="main" type="submit">${l('Отправить','Send message')}${arrow()}</button><span id="result" role="status"></span></div></form>`
+}
+function bindFeedback(){
+ const form=$('#feedback'),file=form.elements.attachment,msg=form.elements.message,submit=$('#feedback button'),result=$('#result')
+ msg.oninput=()=>msg.setCustomValidity(!msg.value.trim()?l('Введите сообщение','Enter a message'):'')
+ file.onchange=()=>{
+  const item=file.files[0]
+  const valid=!item||item.size<=10000000&&/\.(pdf|png|jpe?g|webp|txt|docx?)$/i.test(item.name)
+  file.setCustomValidity(valid?'':l('Выберите PDF, PNG, JPG, WEBP, TXT, DOC или DOCX до 10 МБ','Choose a PDF, PNG, JPG, WEBP, TXT, DOC or DOCX up to 10 MB'))
+  if(!valid)file.reportValidity()
+ }
+ form.onsubmit=async e=>{
+  e.preventDefault()
+  if(submit.disabled)return
+  msg.oninput()
+  if(!form.reportValidity())return
+  const body=new FormData(form)
+  if(!file.files.length)body.delete('attachment')
+  body.set('_subject',l('Сообщение с сайта-портфолио','Portfolio message'))
+  body.set('language',lang)
+  if(location.protocol==='https:')body.set('_url',location.origin+location.pathname)
+  submit.disabled=true
+  result.dataset.state='sending'
+  result.textContent=l('Отправка…','Sending…')
+  const controller=new AbortController()
+  const timer=setTimeout(()=>controller.abort(),30000)
+  try{
+   const res=await fetch(form.action,{method:'POST',headers:{Accept:'application/json'},body,signal:controller.signal})
+   const data=await res.json()
+   if(!res.ok||String(data.success)!=='true'||/activat|confirm your email/i.test(data.message||''))throw Error()
+   result.dataset.state='success'
+   result.textContent=l('Сообщение принято. Спасибо!','Message accepted. Thank you!')
+   form.reset()
+   form.replaceChildren(result)
+  }catch{
+   result.dataset.state='error'
+   result.textContent=l('Отправка не подтверждена. Текст сохранён в форме. Можно написать в Telegram.','Could not confirm delivery. Your message is still here. You can also use Telegram.')
+   result.insertAdjacentHTML('beforeend',ext(telegram,'@'+handle,'feedback'))
+   submit.disabled=false
+  }finally{clearTimeout(timer)}
+ }
+}
+async function copyMail(btn){
+ let ok=false
+ try{await navigator.clipboard.writeText(mail);ok=true}catch{
+  const area=document.createElement('textarea')
+  area.value=mail;area.className='sr';document.body.append(area)
+  area.select()
+  try{ok=document.execCommand('copy')}catch{}
+  area.remove();btn.focus({preventScroll:true})
+ }
+ if(ok){
+  const label=btn.querySelector('span')
+  label.textContent=l('Почта скопирована','Email copied')
+  $('#live').textContent=label.textContent
+  setTimeout(()=>label.textContent=mail,1500)
+ }else{
+  const range=document.createRange()
+  range.selectNodeContents(btn.querySelector('span'))
+  const selection=window.getSelection()
+  selection.removeAllRanges();selection.addRange(range)
+ }
+}
+function panelContent(key){
+ const view=contentFor(key)
+ if(!view)return
+ const [title,body]=view
+ dialog.dataset.showing=key
+ $('#modal-heading').textContent=title
+ $('#return').innerHTML=arrow('left')+l('Назад','Back')
+ const download=$('#cv-download')
+ download.hidden=key!=='cv'
+ download.innerHTML=key==='cv'?cv('download-link'):''
+ panel.innerHTML=body
+ if(!dialog.open)dialog.showModal()
+ dialog.scrollTop=0;$('#return').focus({preventScroll:true})
+ if(key==='feedback')bindFeedback()
+}
+function closePanel(){
+ const key=dialog.dataset.showing
+ if(/^case[0-5]$/.test(key)){
+  panelContent('cases')
+  panel.querySelector('[data-panel="'+key+'"]').focus()
+ }else dialog.close()
+}
+$('#return').onclick=closePanel
+dialog.oncancel=e=>{e.preventDefault();closePanel()}
+dialog.onclose=()=>{if(!dialog.open){panel.replaceChildren();$('#cv-download').replaceChildren();delete dialog.dataset.showing}}
+dialog.addEventListener('click',e=>{
+ if(e.target!==dialog)return
+ const r=dialog.getBoundingClientRect()
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closePanel()
+})
 
-    <section class="humanizm-experience fusion-section" id="experience" data-fusion-tone="lilac">
-      <div class="fusion-section-head humanizm-section-head">
-        <p data-i18n="experienceLabel">КОММЕРЧЕСКИЙ ОПЫТ / 01</p>
-        <h2 data-i18n-html="experienceTitle">Сначала работа.<br />Потом <i>слова.</i></h2>
-        <p class="humanizm-section-lead" data-i18n="experienceLead">Четыре года в технической поддержке: от массовых обращений до B2B-интеграций, диагностики VoIP и технических тикетов для инженеров.</p>
-      </div>
-      <div class="humanizm-jobs">
-        <article class="humanizm-job humanizm-job--current reveal">
-          <header><span>08.2024 - NOW</span><div><h3>TELPHIN</h3><p data-i18n="telphinRole">Специалист первой линии поддержки, высшая категория</p></div><b data-i18n="currentBadge">ТЕКУЩАЯ РАБОТА</b></header>
-          <div class="humanizm-job__body">
-            <p class="humanizm-job__summary" data-i18n="telphinSummary">Сопровождаю B2B-клиентов: облачная АТС, VoIP/SIP и интеграции с amoCRM, Bitrix24 и YCLIENTS. Воспроизвожу инциденты, отделяю настройки от дефекта сервиса и передаю инженерам проверенные гипотезы с доказательствами.</p>
-            <ul class="humanizm-metrics" aria-label="Рабочие показатели" data-i18n-aria="metricsLabel">
-              <li><strong>≈50</strong><span data-i18n="telphinMetricTickets">тикетов за день</span></li><li><strong>≈20</strong><span data-i18n="telphinMetricCalls">звонков за день</span></li><li><strong>6</strong><span data-i18n="telphinMetricInterns">стажёрам помогал</span></li><li><strong>SLA</strong><span data-i18n="telphinMetricSla">приоритет и сроки</span></li>
-            </ul>
-            <details class="humanizm-case-notes">
-              <summary><span data-i18n="casesSummary">Три реальных диагностических эпизода</span><i aria-hidden="true">+</i></summary>
-              <ol><li data-i18n="caseSip">Примерно за 3 минуты нашёл конфликт двойной SIP-регистрации. После удаления дубликата интеграция снова заработала.</li><li data-i18n="caseHuawei">Когда нативное приложение не работало на Huawei, настроил SIP-аккаунт в Zoiper и восстановил звонки.</li><li data-i18n="caseCarrier">Изолировал проблему с блокировкой оператора, связанную с маркировкой на непроходящих вызовах.</li></ol>
-            </details>
-            <p class="humanizm-tool-line"><b data-i18n="toolLineLabel">СРЕДА:</b> Telphin.Office · VoIP/SIP · OTRS · Talk-me · AnyDesk · amoCRM · Bitrix24 · YCLIENTS · Zoiper · Windows</p>
-          </div>
-        </article>
-        <article class="humanizm-job reveal">
-          <header><span>10.2022 - 05.2024</span><div><h3>ER-TELECOM</h3><p data-i18n="erRole">Специалист технической поддержки</p></div><b data-i18n="foundationBadge">БАЗА ДИАГНОСТИКИ</b></header>
-          <div class="humanizm-job__body humanizm-job__body--compact">
-            <p class="humanizm-job__summary" data-i18n="erSummary">Диагностировал интернет, IPTV и телефонию: IP-настройки, роутеры, Wi-Fi, приставки и телефонные шлюзы. Фиксировал результаты в WebARM и Jira, эскалировал сложные случаи и помогал стажёрам.</p>
-            <ul class="humanizm-metrics humanizm-metrics--two" aria-label="Рабочие показатели" data-i18n-aria="metricsLabel"><li><strong>≤120</strong><span data-i18n="erMetricCalls">звонков за смену</span></li><li><strong>≤200</strong><span data-i18n="erMetricIncidents">обращений при крупных авариях</span></li></ul>
-            <p class="humanizm-tool-line"><b data-i18n="toolLineLabel">СРЕДА:</b> WebARM · Jira · TCP/IP · Wi-Fi · IPTV · VoIP · Windows</p>
-          </div>
-        </article>
-      </div>
-    </section>
 
-    <div class="fusion-marquee fusion-marquee--coral" data-marquee aria-hidden="true"><div data-marquee-track><span data-marquee-item>REAL WORK ✦ REAL LIMITS ✦ REAL PROOF ✦ NO INVENTED EXPERIENCE ✦</span></div></div>
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const narrow=matchMedia('(max-width:680px) and (orientation:portrait)')
+const pulls=Array.from(stage.querySelectorAll('.pull'))
+let manual=null,flight=null
+const clamp=(v,lo=0,hi=1)=>Math.min(hi,Math.max(lo,v))
+const ease=v=>v*v*(3-2*v)
+let position=0,current=0,goal=0,animation=0,cards=[],drag=null,range=1
+const max=()=>cards.length-1
+const destination=next=>next===cards.length?0:clamp(next,0,max())
+function measure(){
+ range=(stage.clientWidth+stack.offsetWidth)/2+24
+ draw(position)
+}
+function paintLayer(card,i,d){
+  const phone=narrow.matches
+  const front=clamp(-d),depth=clamp(d,0,2),deep=clamp(d-2)
+  const side=manual?.index===i?manual.side:(i%2?1:-1)
+  const lean=i===0?1-2*clamp(d-1):i%2?-1:1
+  const back=clamp(depth)
+  const x=side*range*front+lean*back*stackWidth*(phone ? .015 : .033)
+  const lift=-(phone?2.45:3.2)*depth
+  const tilt=lean*back*(phone?4.5:6.5)
+  const arrived=1-ease(clamp((d-.04)/.64))
+  card.style.zIndex=String(cards.length-Math.floor(d))
+  card.style.visibility=d<=-1||d>=3?'hidden':'visible'
+  if(d<=-1||d>=3){card.style.transform='none';return}
+  card.style.opacity=String(1-ease(deep))
+  card.style.transform=d===0?'none':'translate3d('+x+'px,'+lift+'%,0) rotate('+tilt+'deg) scale('+(1-.015*depth)+')'
+  if(card.firstElementChild){
+   card.firstElementChild.style.opacity=arrived
+   card.firstElementChild.style.visibility=arrived?'':'hidden'
+  }
+}
+function paintStack(value,held=-1){
+ // Once a card has left the screen, it rejoins the bottom of the deck.
+ cards.forEach((card,i)=>{
+  if(i===held)return
+  const d=i-value
+  paintLayer(card,i,d<=-1?d+cards.length:d)
+ })
+}
+function draw(value){
+ position=value
+ paintStack(value)
+}
+let stackWidth=0
+function controls(){
+ for(const b of pulls){
+  b.hidden=current===0
+  if(current){
+   b.title=l('Назад','Back')+' · '+labels()[current-1]
+   b.setAttribute('aria-label',b.title)
+  }
+ }
+ document.querySelectorAll('nav button').forEach(b=>{
+  if(+b.dataset.jump===current)b.setAttribute('aria-current','page')
+  else b.removeAttribute('aria-current')
+ })
+}
+function rest(index){
+ if(flight){
+  flight.backing?.remove()
+  delete flight.card.dataset.held
+  flight=null
+ }
+ manual=null
+ delete stage.dataset.pulling
+ current=goal=index
+ draw(index)
+ cards.forEach((c,i)=>c.inert=i!==index)
+ controls()
+ stage.dataset.current=String(index)
+ delete stage.dataset.moving
+ $('#live').textContent=labels()[index]
+}
+function go(next,velocity=0){
+ if(flight){cancelAnimationFrame(animation);rest(goal)}
+ drag=null
+ // The slot just past Contacts has the same layout as the first slide.
+ const target=clamp(next,0,cards.length)
+ next=destination(target)
+ cancelAnimationFrame(animation)
+ goal=next
+ const start=position
+ const distance=Math.abs(target-start)
+ if(stack.contains(document.activeElement))stage.focus({preventScroll:true})
+ if(reduced.matches||distance<.001){rest(next);return}
+ // Menu shortcuts skip intermediate cards, even when returning from Contacts.
+ if(distance>1.01){
+  rest(next)
+  stack.animate([{opacity:.55,transform:'translateX('+Math.sign(next-start)*28+'px)'},{opacity:1,transform:'none'}],{duration:245,easing:'ease-out'})
+  return
+ }
+ stage.dataset.moving=''
+ cards.forEach(c=>c.inert=true)
+ const duration=clamp((455+Math.max(0,distance-1)*65)*Math.min(1,Math.sqrt(distance))/(1+Math.min(.4,Math.abs(velocity)*.12)),160,730)
+ const startTime=performance.now()
+ function animate(time){
+  const u=clamp((time-startTime)/duration)
+  const p=velocity||distance<.98?1-(1-u)**3:ease(u)
+  if(u>=1){rest(next);return}
+  draw(start+(target-start)*p)
+  animation=requestAnimationFrame(animate)
+ }
+ animation=requestAnimationFrame(animate)
+}
+function rebuild(){
+ cancelAnimationFrame(animation);drag=null
+ populate();cards=Array.from(stack.children)
+ stackWidth=stack.offsetWidth;measure()
+ rest(goal)
+}
+function resized(){
+ if(flight){cancelAnimationFrame(animation);drag=null;rest(goal)}
+ stackWidth=stack.offsetWidth;measure();controls()
+}
+addEventListener('resize',resized)
+narrow.addEventListener('change',resized)
+reduced.addEventListener('change',()=>go(goal))
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ if(b.dataset.side){
+  if(current&&!stage.hasAttribute('data-moving')){
+   manual={index:current-1,side:Number(b.dataset.side)}
+   go(current-1)
+  }
+  return
+ }
+ if(b.hasAttribute('data-copy')){copyMail(b);return}
+ if(b.dataset.jump!==undefined){
+  if(dialog.open)closePanel()
+  go(+b.dataset.jump)
+ }else if(b.dataset.lang&&lang!==b.dataset.lang){
+  lang=b.dataset.lang;rebuild()
+ }else if(b.dataset.panel)panelContent(b.dataset.panel)
+})
+let previousWheel=0,wheelSum=0,lastSign=0,glide=false
+window.addEventListener('wheel',e=>{
+ if(e.ctrlKey||dialog.open||!e.deltaY)return
+ if(drag&&!drag.edge){
+  e.preventDefault()
+  if(!reduced.matches){
+   hold(drag)
+   drag.angle+=clamp(e.deltaY*(e.deltaMode===0 ? .002 : .06),-.45,.45)
+   drag.spin=0
+   follow(drag)
+  }
+  return
+ }
+ if(Math.abs(e.deltaY)<Math.abs(e.deltaX))return
+ e.preventDefault()
+ const now=performance.now(),dir=Math.sign(e.deltaY)
+ if(now-previousWheel>145||dir!==lastSign){wheelSum=0;glide=false}
+ previousWheel=now;lastSign=dir
+ if(stage.hasAttribute('data-moving')||drag){glide=true;return}
+ if(glide)return
+ wheelSum+=Math.abs(e.deltaY)*(e.deltaMode===1?24:e.deltaMode===2?500:1)
+ if(wheelSum<12)return
+ wheelSum=0;glide=true
+ if(current+dir>=0)go(current+dir)
+},{passive:false})
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&drag&&!dialog.open){
+  e.preventDefault()
+  drop(false)
+  return
+ }
+ if(dialog.open||drag||e.ctrlKey||e.altKey||e.metaKey)return
+ if(e.key===' '&&e.target.closest('button,a'))return
+ const target={ArrowDown:goal+1,ArrowRight:goal+1,PageDown:goal+1,ArrowUp:goal-1,ArrowLeft:goal-1,PageUp:goal-1,Home:0,End:max(),' ':goal+(e.shiftKey?-1:1)}[e.key]
+ if(target===undefined)return
+ e.preventDefault()
+ if(!e.repeat||!stage.hasAttribute('data-moving'))go(target)
+})
 
-    <section class="fusion-proof fusion-section humanizm-proof" id="proof" data-fusion-tone="lime">
-      <div class="fusion-section-head humanizm-section-head">
-        <p data-i18n="proofLabel">ПРОЕКТЫ И ПРАКТИКА / 02</p><h2 data-i18n-html="proofTitle">Можно открыть.<br /><i>И проверить.</i></h2><p class="humanizm-section-lead" data-i18n="proofLead">Работающие проекты, опубликованные приложения и документы с понятным контекстом.</p>
-      </div>
-      <div class="fusion-projects">
-        <a class="fusion-project fusion-project--coral reveal" href="https://kezerio.github.io/" target="_blank" rel="noopener noreferrer" data-games-link><span>01 / SHIPPED</span><h3>ANDROID<br />GAMES</h3><div><p data-i18n="projectGame">Игровой сайт с двумя выпущенными играми в RuStore. Веду идею, требования, постановку задач Codex, ручную проверку, ретест и публикацию.</p><b>UNITY · ANDROID · GAME QA</b></div><i>↗</i></a>
-        <a class="fusion-project fusion-project--blue reveal" href="cases/"><span>02 / DOCUMENTED</span><h3>QA<br />CASES</h3><div><p data-i18n="projectCases">Шесть воспроизводимых дефектов Web, accessibility, iOS и Game QA: окружение, шаги, actual/expected, severity, priority и доказательства.</p><b>WEB · MOBILE · EVIDENCE</b></div><i>↗</i></a>
-        <a class="fusion-project fusion-project--pink reveal" href="api-lab/" target="_blank" rel="noopener noreferrer"><span>03 / ALIVE</span><h3>API<br />LAB</h3><div><p data-i18n="projectApi">GET и POST, JSON, headers, коды 200/401/404/422, негативные и граничные проверки, 9 pytest-тестов и GitHub Actions.</p><b>POSTMAN · FASTAPI · PYTEST</b></div><i>↗</i></a>
-      </div>
-      <div class="humanizm-api-strip reveal" aria-label="Детали API практики" data-i18n-aria="apiDetailsLabel"><span><small>METHODS</small>GET · POST</span><span><small>HEADERS</small>Accept · Content-Type</span><span><small>STATUS</small>200 · 401 · 404 · 422</span><span><small>SCENARIOS</small>positive · negative · boundary</span></div>
-      <div class="humanizm-signal-lab reveal" data-signal-lab>
-        <div class="humanizm-signal-lab__intro">
-          <p data-i18n="signalLabel">QA SIGNAL / ИНТЕРАКТИВНОЕ ДЕМО</p>
-          <h3 data-i18n-html="signalTitle">Как я превращаю<br /><i>«не работает» в проверку.</i></h3>
-          <p data-i18n="signalIntro">Выберите сигнал. Ниже появится короткий маршрут диагностики: от контекста до проверяемого результата.</p>
-        </div>
-        <div class="humanizm-signal-lab__controls" role="group" aria-label="Выберите тестовый сигнал" data-i18n-aria="signalControlsLabel">
-          <button class="is-active" type="button" data-signal-case="calls" aria-pressed="true" data-i18n="signalCalls">Нет входящих звонков</button>
-          <button type="button" data-signal-case="api" aria-pressed="false" data-i18n="signalApi">API вернул 401</button>
-          <button type="button" data-signal-case="integration" aria-pressed="false" data-i18n="signalIntegration">Интеграция молчит</button>
-        </div>
-        <div class="humanizm-signal-lab__route" aria-live="polite" aria-atomic="true">
-          <article><span data-i18n="signalStepContext">01 / КОНТЕКСТ</span><p data-signal-step="context">Фиксирую время, направление звонка, номер, устройство и состояние SIP-регистрации.</p></article>
-          <article><span data-i18n="signalStepHypothesis">02 / ГИПОТЕЗА</span><p data-signal-step="hypothesis">Проверяю настройку маршрута, двойную регистрацию и возможную блокировку оператора.</p></article>
-          <article><span data-i18n="signalStepCheck">03 / ПРОВЕРКА</span><p data-signal-step="check">Отделяю аккаунт, устройство и сеть, затем сверяю журнал звонков и конфигурацию.</p></article>
-          <article><span data-i18n="signalStepResult">04 / РЕЗУЛЬТАТ</span><p data-signal-step="result">Исправляю настройку или передаю инженерам точные метки времени, условия и доказательства.</p></article>
-        </div>
-        <p class="humanizm-signal-lab__note" data-i18n="signalNote">Это демонстрация подхода, а не автоматическая диагностика.</p>
-      </div>
-    </section>
+// The deck chooses the next section. The pointer controls a separate rigid pose.
+let suppressClick=false
+const TAU=Math.PI*2
+stage.addEventListener('pointerdown',e=>{
+ if(drag?.touch&&e.pointerType==='touch'&&!e.isPrimary&&!drag.edge&&!drag.twist&&!reduced.matches){
+  hold(drag)
+  stage.setPointerCapture(e.pointerId)
+  const radius=Math.hypot(e.clientX-drag.downX-drag.dx,e.clientY-drag.downY-drag.dy)
+  drag.twist={id:e.pointerId,x:e.clientX,y:e.clientY,radius,start:drag.angle}
+  drag.bearing=bearing(drag)
+  drag.vx=drag.vy=drag.spin=0
+  return
+ }
+ if(!e.isPrimary||e.button!==0||dialog.open||stage.hasAttribute('data-moving')||drag)return
+ suppressClick=false
+ for(const a of stack.getAnimations())a.finish()
+ const r=stack.getBoundingClientRect()
+ const cx=r.x+r.width/2,cy=r.y+r.height/2
+ const tab=e.target.closest('.pull')
+ const outside=e.clientX<r.left?-1:e.clientX>r.right?1:0
+ const edge=current>0?(Number(tab?.dataset.side)||outside):0
+ const startX=edge*(range-24)
+ const gx=edge?-edge*r.width/2:e.clientX-cx
+ const gy=clamp(e.clientY-cy,-r.height/2,r.height/2)
+ const card=cards[edge?current-1:current]
+ drag={
+  id:e.pointerId,card,tab,edge,cx,cy,gx,gy,startX,touch:e.pointerType==='touch',
+  w:r.width,h:r.height,downX:e.clientX,downY:e.clientY,
+  dx:0,dy:0,vx:0,vy:0,angle:0,spin:0,time:e.timeStamp,
+  inertia:(r.width**2+r.height**2)/12,active:false,back:false,progress:0
+ }
+ // Mouse capture on the original target preserves links and tracks fast movements.
+ if(e.pointerType==='mouse')e.target.setPointerCapture(e.pointerId)
+})
+function hold(d){
+ if(d.active)return
+ d.active=true
+ stage.setPointerCapture(d.id)
+ suppressClick=true
+ if(reduced.matches)return
+ flight=d
+ stage.dataset.pulling=''
+ d.card.dataset.held=''
+}
+function rotatePoint(x,y,angle){
+ const c=Math.cos(angle),s=Math.sin(angle)
+ return {x:x*c-y*s,y:x*s+y*c}
+}
+function bearing(d){
+ return Math.atan2(d.twist.y-d.downY-d.dy,d.twist.x-d.downX-d.dx)
+}
+// Claim a circular gesture only. Let a change of finger spacing zoom the page.
+stage.addEventListener('touchmove',e=>{
+ const turn=drag?.twist
+ if(!turn||e.touches.length!==2||!e.cancelable)return
+ const [a,b]=e.touches
+ const radial=Math.abs(Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)-turn.radius)
+ const arc=Math.abs(drag.angle-turn.start)*turn.radius
+ if(turn.turning||arc>Math.max(1,radial)){
+  turn.turning=true
+  e.preventDefault()
+ }
+},{passive:false})
+// With two fingers the line between the touches controls the rotation directly.
+// The browser retains pinch zoom; pointercancel returns the card to the deck.
+function twist(d,e){
+ if(e.pointerId===d.id){
+  d.dx=e.clientX-d.downX;d.dy=e.clientY-d.downY
+ }else if(e.pointerId===d.twist.id){
+  d.twist.x=e.clientX;d.twist.y=e.clientY
+ }else return
+ const next=bearing(d),delta=next-d.bearing
+ d.angle+=Math.atan2(Math.sin(delta),Math.cos(delta))
+ d.bearing=next
+ d.time=e.timeStamp
+ follow(d)
+}
+// Angular impulse from a drag at a lever arm. A centre grab moves almost straight,
+// while a corner can swing around the cursor. Integrate along curved pointer paths.
+function turn(d,mx,my){
+ const steps=Math.max(1,Math.ceil(Math.hypot(mx,my)/16))
+ const y=d.gy-d.h*.055
+ const inertia=d.inertia+d.gx*d.gx+y*y
+ for(let i=0;i<steps;i++){
+  const arm=rotatePoint(d.gx,y,d.angle)
+  d.angle+=(arm.x*my-arm.y*mx)*.84/(inertia*steps)
+ }
+}
+function sample(d,e){
+ const x=e.clientX-d.downX,y=e.clientY-d.downY
+ if(d.afterTwist&&Math.hypot(x-d.afterTwist.x,y-d.afterTwist.y)>12)d.afterTwist=null
+ if(!d.active){
+  if(Math.hypot(x,y)<7)return
+  hold(d)
+ }
+ const dt=Math.max(5,e.timeStamp-d.time)
+ const mx=x-d.dx,my=y-d.dy
+ const old=d.angle
+ if(!reduced.matches)turn(d,mx,my)
+ // Smooth across the last few samples without keeping the speed of a paused hand.
+ const blend=1-Math.exp(-dt/38)
+ d.vx+=(mx/dt-d.vx)*blend
+ d.vy+=(my/dt-d.vy)*blend
+ d.spin+=((d.angle-old)/dt-d.spin)*blend
+ d.dx=x;d.dy=y;d.time=e.timeStamp
+ if(!d.edge){
+  // Direction can change until release. Never lock the visible pose to an axis.
+  d.back=current>0&&y>Math.abs(x)*1.25
+ }
+ if(!reduced.matches)follow(d)
+}
+function follow(d){
+ const p=d.edge?clamp(-d.edge*d.dx/Math.abs(d.startX)):clamp(Math.hypot(d.dx/d.w,d.dy/d.h)*1.45)
+ const scale=1+.025*clamp(Math.hypot(d.dx,d.dy)/40)
+ const arm=rotatePoint(d.gx*scale,d.gy*scale,d.angle)
+ // Keep the *same point* of the card directly under the finger through rotation.
+ pose(d,d.startX+d.dx+d.gx-arm.x,d.dy+d.gy-arm.y,d.angle,scale,p)
+}
+function pose(d,x,y,angle,scale,p){
+ d.x=x;d.y=y;d.progress=p;d.scale=scale
+ if(d.edge){
+  draw(current-p)
+ }else if(d.back){
+  // The outgoing card will be second in the restored stack. Only its coloured
+  // back is needed under the incoming card; never duplicate its links or IDs.
+  if(!d.backing){
+   d.backing=document.createElement('div')
+   d.backing.className='card-back'
+   d.backing.setAttribute('aria-hidden','true')
+   d.backing.style.backgroundImage=getComputedStyle(d.card).backgroundImage
+   stack.append(d.backing)
+  }
+  paintLayer(d.backing,current,p)
+  d.backing.style.opacity=ease(p)
+  paintStack(current-p,current)
+  paintLayer(cards[current-1],current-1,1-p)
+  cards[current-1].style.zIndex=String(cards.length)
+  d.backing.style.zIndex=String(cards.length-1)
+  cards[current-1].style.opacity=ease(clamp(p*3))
+ }else{
+  if(d.backing)d.backing.style.visibility='hidden'
+  paintStack(current+p,current)
+ }
+ const style=d.card.style
+ style.zIndex=String(cards.length+1)
+ style.visibility='visible';style.opacity='1'
+ d.card.firstElementChild.style.opacity='1'
+ d.card.firstElementChild.style.visibility=''
+ style.transform='translate3d('+x+'px,'+y+'px,0) rotate('+angle+'rad) scale('+scale+')'
+}
+stage.addEventListener('pointermove',e=>{
+ if(drag?.twist)twist(drag,e)
+ else if(drag&&drag.id===e.pointerId)sample(drag,e)
+})
 
-    <section class="humanizm-skills fusion-section" id="skills" data-fusion-tone="blue">
-      <div class="fusion-section-head humanizm-section-head"><p data-i18n="skillsLabel">УРОВНИ НАВЫКОВ / 03</p><h2 data-i18n-html="skillsTitle">Без общей кучи.<br /><i>По уровню практики.</i></h2><p class="humanizm-section-lead" data-i18n="skillsLead">Уровень показывает, где навык применялся: в работе, в собственных проектах или пока изучается.</p></div>
-      <div class="humanizm-skill-grid">
-        <article class="humanizm-skill-panel humanizm-skill-panel--commercial reveal"><header><span>01</span><div><b data-i18n="commercialLevel">КОММЕРЧЕСКИЙ</b><small data-i18n="commercialHint">Ежедневная рабочая практика</small></div></header><ul><li>Troubleshooting</li><li>B2B support</li><li>Integration support</li><li>VoIP / SIP</li><li>CRM integrations</li><li>SLA</li><li>OTRS / Jira</li><li data-i18n="commercialTickets">Технические тикеты</li><li>Retest</li><li data-i18n="commercialCommunication">Коммуникация с клиентом</li></ul></article>
-        <article class="humanizm-skill-panel humanizm-skill-panel--project reveal"><header><span>02</span><div><b data-i18n="projectLevel">ПРОЕКТНЫЙ</b><small data-i18n="projectHint">Применял в собственных продуктах</small></div></header><ul><li>Manual QA</li><li>Postman</li><li>REST / HTTP / JSON</li><li>Git / GitHub</li><li>GitHub Actions</li><li>Unity / Android</li><li>Codex</li><li>Ollama</li><li>ComfyUI</li><li data-i18n="projectPrompting">Итерации промптов и ручная проверка AI-результата</li></ul></article>
-        <article class="humanizm-skill-panel humanizm-skill-panel--learning reveal"><header><span>03</span><div><b data-i18n="learningLevel">НАЧАЛЬНЫЙ</b><small data-i18n="learningHint">Изучаю, без коммерческого опыта</small></div></header><ul><li data-i18n="learningLlm">Формальная LLM evaluation</li><li>Chrome DevTools</li><li>SQL / MySQL</li><li data-i18n="learningPytest">Самостоятельное написание Pytest</li><li data-i18n="learningEnglish">English A2, расту до B1</li></ul></article>
-      </div>
-    </section>
+// Ray from the released centre to just past the viewport, including the corners
+// of a spinning card. Preserve the release tangent instead of snapping sideways.
+function trajectory(d){
+ const speed=Math.hypot(d.vx,d.vy)
+ const weight=Math.min(170,Math.hypot(d.dx,d.dy)*2/Math.max(.001,speed))
+ const ax=d.dx+weight*d.vx,ay=d.dy+weight*d.vy
+ const length=Math.hypot(ax,ay)||1
+ const ux=ax/length,uy=ay/length
+ const pad=Math.hypot(d.w,d.h)/2+48
+ function exit(coord,dir,extent){
+  if(Math.abs(dir)<.00001)return Infinity
+  return ((dir<0?-pad:extent+pad)-coord)/dir
+ }
+ const dist=Math.max(0,Math.min(exit(d.cx+d.x,ux,innerWidth),exit(d.cy+d.y,uy,innerHeight)))
+ const duration=clamp(dist/(1.85+Math.min(3,speed)),165,480)
+ return {dx:dist*ux,dy:dist*uy,duration,spin:clamp(d.spin*duration*.58,-1.4,1.4)}
+}
+function settle(d,commit){
+ const flying=commit&&!d.edge
+ const path=flying?trajectory(d):null
+ const duration=flying?path.duration:395
+ const start=performance.now(),x=d.x,y=d.y,angle=d.angle,scale=d.scale,p=d.progress
+ const targetX=commit?0:d.startX
+ const shortest=angle-TAU*Math.round(angle/TAU)
+ stage.dataset.moving=''
+ if(stack.contains(document.activeElement))stage.focus({preventScroll:true})
+ cards.forEach(c=>c.inert=true)
+ function frame(now){
+  const u=clamp((now-start)/duration)
+  if(u>=1){rest(goal);return}
+  if(flying){
+   const f=u*(1+.18*(1-u))
+   pose(d,x+path.dx*f,y+path.dy*f,angle+path.spin*u*(2-u),scale,p+(1-p)*ease(clamp(u*1.35)))
+  }else{
+   // Damped return, with a small overshoot. Keep the final text pixel-aligned.
+   const k=Math.exp(-6.9*u)*(Math.cos(6.6*u)+6.9/6.6*Math.sin(6.6*u))
+   const t=commit?1:0
+   pose(d,targetX+(x-targetX)*k,y*k,shortest*k,1+(scale-1)*k,clamp(t+(p-t)*k))
+  }
+  animation=requestAnimationFrame(frame)
+ }
+ animation=requestAnimationFrame(frame)
+}
+function drop(allowed){
+ const d=drag
+ drag=null
+ if(!d?.active)return
+ const distance=Math.hypot(d.dx,d.dy)
+ const speed=Math.hypot(d.vx,d.vy)
+ const along=(d.dx*d.vx+d.dy*d.vy)/Math.max(1,distance)
+ const out=d.edge?-d.edge*d.dx:distance
+ const threshold=d.edge?Math.min(88,Math.abs(d.startX)*.17):clamp(Math.min(d.w,d.h)*.23,64,126)
+ const flick=out>32&&speed>.48&&along>.18
+ const commit=allowed&&along>-.45&&(out>threshold||flick)
+ goal=commit?destination(current+(d.edge||d.back?-1:1)):current
+ if(reduced.matches){rest(goal);return}
+ settle(d,commit)
+}
+function release(e){
+ // A child transfers implicit touch capture to the stage when the drag begins.
+ if(e.type==='lostpointercapture'&&e.target!==stage)return
+ if(drag?.twist?.id===e.pointerId){
+  drag.twist=null
+  drag.afterTwist={x:drag.dx,y:drag.dy}
+  if(e.type!=='pointerup')drop(false)
+  return
+ }
+ if(!drag||e.pointerId!==drag.id)return
+ const d=drag
+ if(d.twist){drop(false);return}
+ if(!d.active){
+  drag=null
+  if(d.tab&&e.pointerType==='touch'&&e.type==='pointerup'&&d.tab.contains(document.elementFromPoint(e.clientX,e.clientY))){
+   suppressClick=true
+   d.tab.click()
+  }
+  return
+ }
+ if(e.type==='pointerup'){
+  if(e.clientX!==d.downX+d.dx||e.clientY!==d.downY+d.dy)sample(d,e)
+  else if(e.timeStamp-d.time>85)d.vx=d.vy=d.spin=0
+ }
+ drop(e.type==='pointerup'&&!d.afterTwist)
+}
+for(const type of ['pointerup','pointercancel','lostpointercapture'])window.addEventListener(type,release)
+window.addEventListener('blur',()=>drop(false))
+stage.addEventListener('dragstart',e=>e.preventDefault())
+stage.addEventListener('click',e=>{
+ if(suppressClick&&e.detail>0){e.stopImmediatePropagation();e.preventDefault();suppressClick=false}
+},true)
+rebuild()
 
-    <section class="fusion-story fusion-section humanizm-about" id="about" data-fusion-tone="peach">
-      <div class="fusion-story__photos reveal"><img src="images/about/about-1.webp" alt="Константин Васильев" data-i18n-alt="portraitAlt" /><img src="images/about/about-2.webp" alt="Константин Васильев" data-i18n-alt="portraitAlt" /><span>NOT<br />JUST<br />A CV</span></div>
-      <div class="fusion-story__copy reveal"><p data-i18n="aboutLabel">ЧЕЛОВЕК ЗА РЕЗЮМЕ / 04</p><h2 data-i18n-html="aboutTitle">Спокойный.<br />Технический.<br /><i>Любопытный.</i></h2><p data-i18n="aboutText">Поддержка научила меня не спорить с фразой «не работает», а превращать её в проверяемые условия. AI для меня не должность и не магия, а рабочий инструмент: задачу всё равно нужно понять, результат проверить, а ответственность оставить за собой.</p><div class="fusion-values"><span>NO DRAMA</span><span>QA MINDSET</span><span>AI-ASSISTED</span><span>OWNERSHIP</span></div></div>
-    </section>
+// Preserve previously shared portfolio links.
+function openPortfolioSection(){
+ const name=location.hash.slice(1)
+ const sections={top:0,main:0,profile:0,about:1,skills:1,experience:2,proof:3,projects:3,qa:4,cases:4,learning:5,contact:6,contacts:6}
+ if(!Object.hasOwn(sections,name))return
+ if(dialog.open)dialog.close()
+ cancelAnimationFrame(animation)
+ drag=null
+ rest(sections[name])
+ if(name==='cases')panelContent('cases')
+ if(name==='skills')panelContent('skills')
+ if(name==='contact'&&langs.get('feedback')==='1')panelContent('feedback')
+}
+addEventListener('hashchange',openPortfolioSection)
+openPortfolioSection()
 
-    <section class="final-learning fusion-section humanizm-learning" id="learning">
-      <div class="fusion-section-head humanizm-section-head"><p data-i18n="learningSectionLabel">ОБУЧЕНИЕ / 05</p><h2 data-i18n-html="learningSectionTitle">Учусь.<br />Проверяю.<br /><i>Применяю.</i></h2></div>
-      <div class="final-learning__grid">
-        <article class="final-certificate reveal"><img src="certificates/ai-foundations.webp" alt="Сертификат Основы ИИ" data-i18n-alt="certificateAiAlt" /><div><span>01</span><h3 data-i18n="certificateAi">Основы ИИ</h3><p data-i18n="courseLabel">Сертификат о прохождении курса</p></div></article>
-        <article class="final-certificate reveal"><img src="certificates/agents-workflows.webp" alt="Сертификат Агенты и рабочие процессы" data-i18n-alt="certificateAgentsAlt" /><div><span>02</span><h3 data-i18n="certificateAgents">Агенты и рабочие процессы</h3><p data-i18n="courseLabel">Сертификат о прохождении курса</p></div></article>
-        <article class="final-certificate reveal"><img src="certificates/test-automation-foundation.png" alt="Сертификат по основам тестовой автоматизации" data-i18n-alt="certificateAutomationAlt" /><div><span>03</span><h3>Test Automation Foundation</h3><p data-i18n="courseLabel">Сертификат о прохождении курса</p></div></article>
-      </div>
-    </section>
+</script>
+<!-- Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
 
-    <section class="fusion-contact fusion-section humanizm-contact" id="contact" data-fusion-tone="cream">
-      <p data-i18n="contactLabel">МОЖНО ПРОСТО НАПИСАТЬ / 06</p><h2 data-i18n-html="contactTitle">Давайте сделаем<br /><span>понятнее</span><br />вместе.</h2>
-      <div class="final-contact-facts"><span data-i18n="factFormat">Удалённо, гибрид или офис</span><span data-i18n="factRelocation">Готов к релокации</span><span data-i18n="factTimezone">Готов работать по часовому поясу компании</span><span data-i18n="factEnglish">Английский A2, расту до B1</span></div>
-      <div class="fusion-contact__row"><p data-i18n="contactText">Рассматриваю техническую поддержку, сопровождение интеграций, Manual QA и AI-assisted product роли, где важны диагностика, ясная документация и проверяемый результат.</p><div><button class="humanizm-feedback-open" type="button" data-feedback-open><span data-i18n="feedbackOpen">Обратная связь</span> ↗</button><a href="https://t.me/CIOL_K" target="_blank" rel="noopener noreferrer">Telegram ↗</a><button type="button" data-copy-email title="aniyurotaxo084@gmail.com"><span data-email-button-label>Email</span> <span aria-hidden="true">↗</span></button><a href="cv/Konstantin_Vasiliev_CV_RU.pdf" data-cv-link download="Konstantin_Vasiliev_CV_RU.pdf">CV ↓</a><span class="humanizm-sr-only" data-email-status role="status" aria-live="polite"></span></div></div>
-    </section>
-  </main>
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
 
-  <dialog class="humanizm-feedback" data-feedback-dialog aria-labelledby="feedback-title">
-    <form class="humanizm-feedback__form" action="https://formsubmit.co/aniyurotaxo084@gmail.com" method="POST" enctype="multipart/form-data" target="_blank" rel="noopener noreferrer" data-feedback-form>
-      <input type="hidden" name="_subject" value="Portfolio feedback / Обратная связь" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_url" value="https://kezerio.github.io/kezerio-qa-portfolio/" />
-      <input type="hidden" name="language" value="ru" data-feedback-language />
-      <input class="humanizm-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <header>
-        <div><p data-i18n="feedbackEyebrow">ОБРАТНАЯ СВЯЗЬ / БЕЗ РЕГИСТРАЦИИ</p><h2 id="feedback-title" data-i18n-html="feedbackTitle">Расскажите<br /><i>по делу.</i></h2></div>
-        <button type="button" data-feedback-close aria-label="Закрыть форму" data-i18n-aria="feedbackClose">×</button>
-      </header>
-      <p class="humanizm-feedback__intro" data-i18n="feedbackIntro">Можно предложить улучшение, сообщить об ошибке или обсудить работу. Поля с * обязательны.</p>
-      <div class="humanizm-feedback__grid">
-        <label><span><b data-i18n="feedbackName">Имя *</b><output data-name-count>0 / 30</output></span><input type="text" name="name" maxlength="30" autocomplete="name" required placeholder="До 30 символов" data-i18n-placeholder="feedbackNamePlaceholder" /></label>
-        <label><span><b data-i18n="feedbackEmail">Email для ответа *</b></span><input type="email" name="email" maxlength="254" autocomplete="email" required placeholder="name@example.com" /></label>
-      </div>
-      <label class="humanizm-feedback__message"><span><b data-i18n="feedbackMessage">Сообщение *</b><output data-message-count>0 / 3000</output></span><textarea name="message" maxlength="3000" required placeholder="Что вы заметили или хотите обсудить?" data-i18n-placeholder="feedbackMessagePlaceholder"></textarea></label>
-      <label class="humanizm-feedback__file"><span><b data-i18n="feedbackFile">Файл, если нужен</b><small data-i18n="feedbackFileHint">PDF, PNG, JPG, WEBP, TXT, DOC или DOCX. До 10 МБ.</small></span><input type="file" name="attachment" accept=".pdf,.png,.jpg,.jpeg,.webp,.txt,.doc,.docx" data-feedback-file /><em data-feedback-file-status role="status" data-i18n="feedbackFileEmpty">Файл не выбран</em></label>
-      <p class="humanizm-feedback__warning" data-i18n="feedbackWarning">Не прикладывайте пароли, токены, документы с платёжными или другими секретными данными.</p>
-      <label class="humanizm-feedback__consent"><input type="checkbox" name="privacy_consent" value="yes" required /><span><span data-i18n="feedbackConsent">Согласен на обработку имени, email, сообщения и выбранного файла для ответа. Данные передаются через FormSubmit и электронную почту.</span> <a href="privacy/" target="_blank" rel="noopener noreferrer" data-i18n="feedbackPrivacy">Подробнее о приватности ↗</a></span></label>
-      <div class="humanizm-feedback__actions"><button type="submit" data-feedback-submit data-i18n="feedbackSubmit">Продолжить отправку ↗</button><p data-i18n="feedbackSubmitNote">Защищённая отправка откроется в новой вкладке. FormSubmit может попросить пройти CAPTCHA.</p></div>
-    </form>
-  </dialog>
-  <div class="humanizm-toast" data-site-toast role="status" aria-live="polite" aria-atomic="true"></div>
 
-  <footer class="fusion-footer humanizm-footer"><span>KONSTANTIN VASILIEV®</span><span>QUALITY WITH A HUMAN PULSE</span><a href="privacy/" data-i18n="privacyLink">Приватность и данные</a><span>© <b data-year></b></span></footer>
-  <aside class="humanizm-privacy-note" data-privacy-note aria-labelledby="privacy-note-title"><button type="button" data-privacy-close aria-label="Закрыть уведомление" data-i18n-aria="privacyClose">×</button><strong id="privacy-note-title" data-i18n="privacyTitle">Здесь нет рекламных cookies</strong><p data-i18n="privacyText">Язык и отметка закрытия хранятся в localStorage. Данные формы передаются FormSubmit только после вашего согласия и отправки. Рекламы и аналитики нет.</p><div><button type="button" data-privacy-accept data-i18n="privacyAccept">Понятно</button><a href="privacy/" data-i18n="privacyMore">Подробнее</a></div></aside>
-  <button class="site-back-to-top" type="button" data-back-to-top aria-label="Наверх" aria-hidden="true" tabindex="-1"><span aria-hidden="true">↑</span></button>
-  <script src="assets/human-in-motion.js?v=20260905-feedback-link" defer></script>
-  <script src="assets/desktop-motion.js?v=20260905-signal" defer></script>
-  <script src="assets/back-button.js?v=20260905-marquee-history" defer></script>
-</body>
-</html>
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting - - in part or in whole - - any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2021 The Onest Project Authors (https://github.com/googlefonts/onest)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting - - in part or in whole - - any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ --></body></html>
